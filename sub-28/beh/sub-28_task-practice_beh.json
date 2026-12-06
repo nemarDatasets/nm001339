@@ -1,0 +1,29 @@
+{
+  "participant_id": {
+    "Description": "BIDS participant identifier"
+  },
+  "image1": {
+    "Description": "The first image displayed in the 'recall order' task, positioned on the left"
+  },
+  "image2": {
+    "Description": "The second image displayed in the 'recall order' task, positioned in the middle"
+  },
+  "image3": {
+    "Description": "The third image displayed in the 'recall order' task, positioned on the right"
+  },
+  "order": {
+    "Description": "The correct order of the three images as they were originally presented"
+  },
+  "textbox_2.text": {
+    "Description": "Text entered by the participant indicating the order they believe the images were presented"
+  },
+  "corr": {
+    "Description": "Indicates whether the participant's response was correct (1) or incorrect (0)"
+  },
+  "button.timesOn": {
+    "Description": "Number of times the button was pressed during the trial"
+  },
+  "date": {
+    "Description": "Date and time when the experiment was conducted"
+  }
+}

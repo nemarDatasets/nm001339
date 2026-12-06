@@ -1,0 +1,72 @@
+{
+  "scene": {
+    "Description": "The different objects dragged in the arrangement task, including a total of 6 interacting target objects and different types of boxes and figures(8 each)."
+  },
+  "participant_id": {
+    "Description": "BIDS participant identifier"
+  },
+  "pictype_df1": {
+    "Description": "Types of objects dragged in the task",
+    "Levels": {
+      "CaseType": "The type of object dragged in the task is one case",
+      "HumanType": "The type of object dragged in the task is a pedestrian"
+    }
+  },
+  "startx_df1": {
+    "Description": "Initial virtual x-coordinates of objects dragged in the task",
+    "Units": "arrangement virtual meter"
+  },
+  "starty_df1": {
+    "Description": "Initial virtual y-coordinates of objects dragged in the task",
+    "Units": "arrangement virtual meter"
+  },
+  "posx_df1": {
+    "Description": "Final virtual x-coordinates of objects dragged in the task",
+    "Units": "arrangement virtual meter"
+  },
+  "posy_df1": {
+    "Description": "Final virtual y-coordinates of objects dragged in the task",
+    "Units": "arrangement virtual meter"
+  },
+  "deltime_df1": {
+    "Description": "Drag time",
+    "Units": "s"
+  },
+  "deltime_df1.1": {
+    "Description": "Simulates time to drag to the correct position",
+    "Units": "s"
+  },
+  "image": {
+    "Description": "Picture Material Path"
+  },
+  "value": {
+    "Description": "Real utility of the object, 1 for positive valence, 0 for no valence, -1 for negative valence"
+  },
+  "pictype_standard": {
+    "Description": "Types of objects dragged in the task(same as pictype_df1)",
+    "Levels": {
+      "CaseType": "In which scene mission are objects dragged",
+      "HumanType": "Description of HumanType"
+    }
+  },
+  "posx_standard": {
+    "Description": "Final actual virtual standard x-coordinates of objects",
+    "Units": "arrangement virtual meter"
+  },
+  "posy_standard": {
+    "Description": "Final actual virtual standard y-coordinates of objects",
+    "Units": "arrangement virtual meter"
+  },
+  "cosine_distance": {
+    "Description": "Cosine distance between dragged object coordinates and actual standard coordinates",
+    "Units": "arrangement virtual meter"
+  },
+  "euclidean_distance": {
+    "Description": "Euclidean distance between dragged object coordinates and actual standard coordinates",
+    "Units": "arrangement virtual meter"
+  },
+  "manhattan_distance": {
+    "Description": "Manhattan distance between dragged object coordinates and actual standard coordinates",
+    "Units": "arrangement virtual meter"
+  }
+}

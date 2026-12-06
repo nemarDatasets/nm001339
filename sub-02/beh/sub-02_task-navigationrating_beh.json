@@ -1,0 +1,21 @@
+{
+  "participant_id": {
+    "Description": "BIDS participant identifier"
+  },
+  "ExpState": {
+    "Description": "The type of navigation where the trial is located",
+    "Levels": {
+      "SpaceNavigation": "At that trial participants were completing spatial navigation task",
+      "SocialNavigation": "At that trial participants were completing social navigation task"
+    }
+  },
+  "Trial": {
+    "Description": "No. of trials"
+  },
+  "Anxiety": {
+    "Description": "Self-rated Anxiety Score, a scale from 1-7 about their current level of anxiety, with higher scores being more anxious"
+  },
+  "Will": {
+    "Description": "Self-assessed willingness score, about their current willingness to continue to navigate from 1-7, the higher the score the more willing to continue to navigate"
+  }
+}

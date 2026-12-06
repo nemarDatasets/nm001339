@@ -1,0 +1,2 @@
+1.0.0 2026-12-06
+  - Initial BIDS-EEG curation of ScienceDB 10.57760/sciencedb.23155 V3 (60 participants [59 with 500 Hz 32-ch mBrainTrain Smarting PRO BrainVision EEG across 241 runs + CapTrak 3D coordinates, sub-16 behavioral-only], VR spatial and social navigation task, date-scrubbed).

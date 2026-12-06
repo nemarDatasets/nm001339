@@ -1,0 +1,1839 @@
+{
+
+    "Name": "Social Navigation Skills and Anxiety Questionnaire Day1",
+    "Description": "During the questionnaire completion phase, participants were instructed to fill out the Spatial Anxiety Questionnaire(SAQ) and Santa Barbara Sense of Direction Scale (SBSOD)(Hegarty, M. et al., 2002; Lyons, I. M., Ramirez, G.,  et al., 2018). These questionnaires were used to evaluate the participants' proficiency in spatial orientation skills related to environmental learning and navigation, map reading, and distance-direction judgments.Furthermore, participants were mandated to complete questionnaires pertaining to emotional or anxiety-related aspects, including Liebowitz Social Anxiety Scale(LSAS), Self-rating Anxiety Scale, and other similar measures. ",
+
+    "participant_id": {
+        "Description": "The number of the subject, in the format sub-xx",
+        "TranslatedDescription": "被试编号，格式为'sub-xx'"
+    },
+    "sas_nervous": {
+        "Description": "Rate how often you have felt this way in the last week. — I feel more nervous and anxious than usual.",
+        "TranslatedDescription": "你在最近一周内的多长时间有这样的感受 — 我觉得比平常容易紧张和着急",
+        "Levels": {
+            "绝大部分或全部时间": "Most or all of the time",
+            "相当多时间": "Good part of the time",
+            "没有或很少时间": "None or a little of the time",
+            "小部分时间": "Some of the time"
+        }
+    },
+    "sas_afraid": {
+        "Description": "I feel afraid for no reason at all.",
+        "TranslatedDescription": "我无缘无故地感到害怕",
+        "Levels": {
+            "绝大部分或全部时间": "Most or all of the time",
+            "相当多时间": "Good part of the time",
+            "没有或很少时间": "None or a little of the time",
+            "小部分时间": "Some of the time"
+        }
+    },
+    "sas_fall_apart": {
+        "Description": "I feel like I'm falling apart and going to pieces.",
+        "TranslatedDescription": "我觉得我可能将要发疯",
+        "Levels": {
+            "绝大部分或全部时间": "Most or all of the time",
+            "相当多时间": "Good part of the time",
+            "没有或很少时间": "None or a little of the time",
+            "小部分时间": "Some of the time"
+        }
+    },
+    "sas_alright": {
+        "Description": "I feel that everything is all right and nothing bad will happen.",
+        "TranslatedDescription": "我觉得一切都很好，也不会发生什么不幸",
+        "Levels": {
+            "绝大部分或全部时间": "Most or all of the time",
+            "相当多时间": "Good part of the time",
+            "没有或很少时间": "None or a little of the time",
+            "小部分时间": "Some of the time"
+        }
+    },
+    "sas_upset_panicky": {
+        "Description": "I get upset easily or feel panicky.",
+        "TranslatedDescription": "我容易心里烦乱或觉得惊慌",
+        "Levels": {
+            "绝大部分或全部时间": "Most or all of the time",
+            "相当多时间": "Good part of the time",
+            "没有或很少时间": "None or a little of the time",
+            "小部分时间": "Some of the time"
+        }
+    },
+    "sas_shake_tremble": {
+        "Description": "My arms and legs shake and tremble.",
+        "TranslatedDescription": "我手脚发抖打颤",
+        "Levels": {
+            "绝大部分或全部时间": "Most or all of the time",
+            "相当多时间": "Good part of the time",
+            "没有或很少时间": "None or a little of the time",
+            "小部分时间": "Some of the time"
+        }
+    },
+    "sas_headache_pains": {
+        "Description": "I am bothered by headaches, neck and back pains.",
+        "TranslatedDescription": "我因为头痛、头颈痛和背痛而苦恼",
+        "Levels": {
+            "绝大部分或全部时间": "Most or all of the time",
+            "相当多时间": "Good part of the time",
+            "没有或很少时间": "None or a little of the time",
+            "小部分时间": "Some of the time"
+        }
+    },
+    "sas_weak_tired": {
+        "Description": "I feel weak and get tired easily.",
+        "TranslatedDescription": "我感觉容易衰弱和疲乏",
+        "Levels": {
+            "绝大部分或全部时间": "Most or all of the time",
+            "相当多时间": "Good part of the time",
+            "没有或很少时间": "None or a little of the time",
+            "小部分时间": "Some of the time"
+        }
+    },
+    "sas_calm": {
+        "Description": "I feel calm and can sit still easily.",
+        "TranslatedDescription": "我觉得心平气和，并且容易安静地坐着",
+        "Levels": {
+            "绝大部分或全部时间": "Most or all of the time",
+            "相当多时间": "Good part of the time",
+            "没有或很少时间": "None or a little of the time",
+            "小部分时间": "Some of the time"
+        }
+    },
+    "sas_heartbeat": {
+        "Description": "I can feel my heart beating fast.",
+        "TranslatedDescription": "我觉得心跳得很快",
+        "Levels": {
+
+                "绝大部分或全部时间": "Most or all of the time",
+                "相当多时间": "Good part of the time",
+                "没有或很少时间": "None or a little of the time",
+                "小部分时间": "Some of the time"
+        }
+    },
+    "sas_dizzy_spells": {
+        "Description": "I am bothered by dizzy spells",
+        "TranslatedDescription": "我因为一阵阵头晕而苦恼",
+        "Levels": {
+            "绝大部分或全部时间": "Most or all of the time",
+            "相当多时间": "Good part of the time",
+            "没有或很少时间": "None or a little of the time",
+            "小部分时间": "Some of the time"
+        }
+    },
+    "sas_faint": {
+        "Description": "I have fainting spells or feel faint.",
+        "TranslatedDescription": "我有晕倒发作，或觉得要晕倒似的",
+        "Levels": {
+            "绝大部分或全部时间": "Most or all of the time",
+            "相当多时间": "Good part of the time",
+            "没有或很少时间": "None or a little of the time",
+            "小部分时间": "Some of the time"
+        }
+    },
+    "sas_breathe": {
+        "Description": "I can breathe in and out easily.",
+        "TranslatedDescription": "我吸气呼气都感到很容易",
+        "Levels": {
+            "绝大部分或全部时间": "Most or all of the time",
+            "相当多时间": "Good part of the time",
+            "没有或很少时间": "None or a little of the time",
+            "小部分时间": "Some of the time"
+        }
+    },
+    "sas_indigestion": {
+        "Description": "I am bothered by stomachaches or indigestion.",
+        "TranslatedDescription": "我因为胃痛和消化不良而苦恼",
+        "Levels": {
+            "绝大部分或全部时间": "Most or all of the time",
+            "相当多时间": "Good part of the time",
+            "没有或很少时间": "None or a little of the time",
+            "小部分时间": "Some of the time"
+        }
+    },
+    "sas_empty_bladder": {
+        "Description": "I have to empty my bladder often",
+        "TranslatedDescription": "我常常要小便",
+        "Levels": {
+            "绝大部分或全部时间": "Most or all of the time",
+            "相当多时间": "Good part of the time",
+            "没有或很少时间": "None or a little of the time",
+            "小部分时间": "Some of the time"
+        }
+    },
+    "sas_finger_numbness": {
+        "Description": "I get feelings of numbness and tingling in my fingers and toes",
+        "TranslatedDescription": "我手脚麻木和刺痛",
+        "Levels": {
+            "绝大部分或全部时间": "Most or all of the time",
+            "相当多时间": "Good part of the time",
+            "没有或很少时间": "None or a little of the time",
+            "小部分时间": "Some of the time"
+        }
+    },
+    "sas_dry_hands": {
+        "Description": "My hands are usually dry and warm.",
+        "TranslatedDescription": "我的手常常是干燥温暖的",
+        "Levels": {
+            "绝大部分或全部时间": "Most or all of the time",
+            "相当多时间": "Good part of the time",
+            "没有或很少时间": "None or a little of the time",
+            "小部分时间": "Some of the time"
+        }
+    },
+    "sas_hot_face": {
+        "Description": "My face gets hot and blushes.",
+        "TranslatedDescription": "我脸红发热",
+        "Levels": {
+            "没有或很少时间": "None or a little of the time",
+            "相当多时间": "Good part of the time",
+            "小部分时间": "Some of the time"
+        }
+    },
+    "sas_sleep_well": {
+        "Description": "I fall asleep easily and get a good night's rest.",
+        "TranslatedDescription": "我容易入睡并且一夜睡得很好",
+        "Levels": {
+            "绝大部分或全部时间": "Most or all of the time",
+            "相当多时间": "Good part of the time",
+            "没有或很少时间": "None or a little of the time",
+            "小部分时间": "Some of the time"
+        }
+    },
+    "sas_nightmares": {
+        "Description": "I have nightmares.",
+        "TranslatedDescription": "我做噩梦",
+        "Levels": {
+            "没有或很少时间": "None or a little of the time",
+            "相当多时间": "Good part of the time",
+            "小部分时间": "Some of the time"
+        }
+    },
+    "sias_nervous": {
+        "Description": "Read carefully and evaluate by number how well they match your own personality and feelings: I get nervous when I talk to authority figures.",
+        "TranslatedDescription": "请仔细阅读并通过数字来来评价这些句子与你自身的性格以及感觉的符合程度: 我和权威人物对话的时候感到紧张",
+        "Levels": {
+            "和我完全不符合": "Not at all characteristic or true of me.",
+            "和我有一点符合": "Slightly characteristic or true of me.",
+            "和我比较符合": "Moderately characteristic or true of me.",
+            "和我非常符合": "Very characteristic or true of me.",
+            "和我完全符合": "Extremely characteristic or true of me."
+        }
+    },
+    "sias_difficulty_eye_contact": {
+        "Description": "I have difficulty making eye contact with others.",
+        "TranslatedDescription": "我不敢和他人有眼神交流",
+        "Levels": {
+            "和我完全不符合": "Not at all characteristic or true of me.",
+            "和我有一点符合": "Slightly characteristic or true of me.",
+            "和我比较符合": "Moderately characteristic or true of me.",
+            "和我非常符合": "Very characteristic or true of me.",
+            "和我完全符合": "Extremely characteristic or true of me."
+        }
+    },
+    "sias_tense_myself": {
+        "Description": " I become tense if I have to talk about myself or my feelings.",
+        "TranslatedDescription": "在谈论自己的情况或者感觉的时候，感到紧张",
+        "Levels": {
+            "和我完全不符合": "Not at all characteristic or true of me.",
+            "和我有一点符合": "Slightly characteristic or true of me.",
+            "和我比较符合": "Moderately characteristic or true of me.",
+            "和我非常符合": "Very characteristic or true of me.",
+            "和我完全符合": "Extremely characteristic or true of me."
+        }
+    },
+    "sias_mix_colleagues": {
+        "Description": "I find it difficult to mix comfortably with the people I work with.",
+        "TranslatedDescription": "我很难和同事舒服的相处",
+        "Levels": {
+            "和我完全不符合": "Not at all characteristic or true of me.",
+            "和我有一点符合": "Slightly characteristic or true of me.",
+            "和我比较符合": "Moderately characteristic or true of me.",
+            "和我非常符合": "Very characteristic or true of me.",
+            "和我完全符合": "Extremely characteristic or true of me."
+        }
+    },
+    "sias_friends_own_age": {
+        "Description": " I find it easy to make friends my own age.",
+        "TranslatedDescription": "我和同龄人交朋友比较容易",
+        "Levels": {
+            "和我完全不符合": "Not at all characteristic or true of me.",
+            "和我有一点符合": "Slightly characteristic or true of me.",
+            "和我比较符合": "Moderately characteristic or true of me.",
+            "和我非常符合": "Very characteristic or true of me.",
+            "和我完全符合": "Extremely characteristic or true of me."
+        }
+    },
+    "sias_tense_meet_acquaintance": {
+        "Description": "I tense up if I meet an acquaintance in the street.",
+        "TranslatedDescription": "在街上遇到熟人会我感到手足无措",
+        "Levels": {
+            "和我完全不符合": "Not at all characteristic or true of me.",
+            "和我有一点符合": "Slightly characteristic or true of me.",
+            "和我比较符合": "Moderately characteristic or true of me.",
+            "和我非常符合": "Very characteristic or true of me.",
+            "和我完全符合": "Extremely characteristic or true of me."
+        }
+    },
+    "sias_uncomfortable_mix_socially": {
+        "Description": "When mixing socially, I am uncomfortable.",
+        "TranslatedDescription": "参加社交活动让我觉得不舒服",
+        "Levels": {
+            "和我完全不符合": "Not at all characteristic or true of me.",
+            "和我有一点符合": "Slightly characteristic or true of me.",
+            "和我比较符合": "Moderately characteristic or true of me.",
+            "和我非常符合": "Very characteristic or true of me.",
+            "和我完全符合": "Extremely characteristic or true of me."
+        }
+    },
+    "sias_alone_with_one_other": {
+        "Description": "I feel tense if I am alone with just one other person.",
+        "TranslatedDescription": "和他人独处时我感到紧张",
+        "Levels": {
+            "和我完全不符合": "Not at all characteristic or true of me.",
+            "和我有一点符合": "Slightly characteristic or true of me.",
+            "和我比较符合": "Moderately characteristic or true of me.",
+            "和我非常符合": "Very characteristic or true of me.",
+            "和我完全符合": "Extremely characteristic or true of me."
+        }
+    },
+    "sias_ease_meet_people": {
+        "Description": "I am at ease meeting people at parties, etc.",
+        "TranslatedDescription": "和别人见面我很轻松",
+        "Levels": {
+            "和我完全不符合": "Not at all characteristic or true of me.",
+            "和我有一点符合": "Slightly characteristic or true of me.",
+            "和我比较符合": "Moderately characteristic or true of me.",
+            "和我非常符合": "Very characteristic or true of me.",
+            "和我完全符合": "Extremely characteristic or true of me."
+        }
+    },
+    "sias_difficulty_talk": {
+        "Description": "I have difficulty talking with other people.",
+        "TranslatedDescription": "我和他人交谈有困难",
+        "Levels": {
+            "和我完全不符合": "Not at all characteristic or true of me.",
+            "和我有一点符合": "Slightly characteristic or true of me.",
+            "和我比较符合": "Moderately characteristic or true of me.",
+            "和我非常符合": "Very characteristic or true of me.",
+            "和我完全符合": "Extremely characteristic or true of me."
+        }
+    },
+    "sias_easy_think": {
+        "Description": "I find it easy to think of things to talk about.",
+        "TranslatedDescription": "思考将要谈论的事情对我来说并不困难",
+        "Levels": {
+            "和我完全不符合": "Not at all characteristic or true of me.",
+            "和我有一点符合": "Slightly characteristic or true of me.",
+            "和我比较符合": "Moderately characteristic or true of me.",
+            "和我非常符合": "Very characteristic or true of me.",
+            "和我完全符合": "Extremely characteristic or true of me."
+        }
+    },
+    "sias_worry_express_self": {
+        "Description": "I worry about expressing myself in case I appear awkward.",
+        "TranslatedDescription": "我害怕自己表现的不好",
+        "Levels": {
+            "和我完全不符合": "Not at all characteristic or true of me.",
+            "和我有一点符合": "Slightly characteristic or true of me.",
+            "和我比较符合": "Moderately characteristic or true of me.",
+            "和我非常符合": "Very characteristic or true of me.",
+            "和我完全符合": "Extremely characteristic or true of me."
+        }
+    },
+    "sias_disagree_view": {
+        "Description": "I find it difficult to disagree with another’s point of view.",
+        "TranslatedDescription": "我难以拒绝他人的观点",
+        "Levels": {
+            "和我完全不符合": "Not at all characteristic or true of me.",
+            "和我有一点符合": "Slightly characteristic or true of me.",
+            "和我比较符合": "Moderately characteristic or true of me.",
+            "和我非常符合": "Very characteristic or true of me.",
+            "和我完全符合": "Extremely characteristic or true of me."
+        }
+    },
+    "sias_difficulty_talk_opposite_sex": {
+        "Description": "I have difficulty talking to attractive persons of the opposite sex.",
+        "TranslatedDescription": "我不敢和漂亮或者帅气的异性说话",
+        "Levels": {
+            "和我完全不符合": "Not at all characteristic or true of me.",
+            "和我有一点符合": "Slightly characteristic or true of me.",
+            "和我比较符合": "Moderately characteristic or true of me.",
+            "和我非常符合": "Very characteristic or true of me.",
+            "和我完全符合": "Extremely characteristic or true of me."
+        }
+    },
+    "sias_worry_saying_social": {
+        "Description": "I find myself worrying that I won’t know what to say in social situations.",
+        "TranslatedDescription": "在社交场合，我担心不知道说什么好",
+        "Levels": {
+            "和我完全不符合": "Not at all characteristic or true of me.",
+            "和我有一点符合": "Slightly characteristic or true of me.",
+            "和我比较符合": "Moderately characteristic or true of me.",
+            "和我非常符合": "Very characteristic or true of me.",
+            "和我完全符合": "Extremely characteristic or true of me."
+        }
+    },
+    "sias_nervous_mixing_not_know": {
+        "Description": "I am nervous mixing with people I don’t know well.",
+        "TranslatedDescription": "和不熟悉的人呆在一起时我感到紧张",
+        "Levels": {
+            "和我完全不符合": "Not at all characteristic or true of me.",
+            "和我有一点符合": "Slightly characteristic or true of me.",
+            "和我比较符合": "Moderately characteristic or true of me.",
+            "和我非常符合": "Very characteristic or true of me.",
+            "和我完全符合": "Extremely characteristic or true of me."
+        }
+    },
+    "sias_talking_embarrassing": {
+        "Description": "I feel I’ll say something embarrassing when talking.",
+        "TranslatedDescription": "我觉得说话尴尬",
+        "Levels": {
+            "和我完全不符合": "Not at all characteristic or true of me.",
+            "和我有一点符合": "Slightly characteristic or true of me.",
+            "和我比较符合": "Moderately characteristic or true of me.",
+            "和我非常符合": "Very characteristic or true of me.",
+            "和我完全符合": "Extremely characteristic or true of me."
+        }
+    },
+    "sias_worry_ignored": {
+        "Description": "When mixing in a group, I find myself worrying I will be ignored.",
+        "TranslatedDescription": "在集体中害怕自己被忽略",
+        "Levels": {
+            "和我完全不符合": "Not at all characteristic or true of me.",
+            "和我有一点符合": "Slightly characteristic or true of me.",
+            "和我比较符合": "Moderately characteristic or true of me.",
+            "和我非常符合": "Very characteristic or true of me.",
+            "和我完全符合": "Extremely characteristic or true of me."
+        }
+    },
+    "sias_tense_mixing_in_group": {
+        "Description": "I am tense mixing in a group.",
+        "TranslatedDescription": "我在集体中感觉到焦虑",
+        "Levels": {
+            "和我完全不符合": "Not at all characteristic or true of me.",
+            "和我有一点符合": "Slightly characteristic or true of me.",
+            "和我比较符合": "Moderately characteristic or true of me.",
+            "和我非常符合": "Very characteristic or true of me.",
+            "和我完全符合": "Extremely characteristic or true of me."
+        }
+    },
+    "sias_nervous_greet": {
+        "Description": "I am unsure whether to greet someone I know only slightly.",
+        "TranslatedDescription": "我时常不知道要不要和别人打招呼",
+        "Levels": {
+            "和我完全不符合": "Not at all characteristic or true of me.",
+            "和我有一点符合": "Slightly characteristic or true of me.",
+            "和我比较符合": "Moderately characteristic or true of me.",
+            "和我非常符合": "Very characteristic or true of me.",
+            "和我完全符合": "Extremely characteristic or true of me."
+        }
+    },
+    "lsas_telephone_public_fear": {
+        "Description": "Telephoning in public. -Fear/Nervous",
+        "TranslatedDescription": "公众场合打电话—害怕/焦虑",
+        "Levels": {
+            "从未(0%)": "Never(0%)",
+            "偶尔(1-33%)": "Occasionally(1-33%)",
+            "经常(34-66%)": "Often(34-66%)",
+            "总是(67-100%)": "Always(67-100%)"
+        }
+    },
+    "lsas_telephone_public_avoid": {
+        "Description": "Telephoning in public. -Avoidance",
+        "TranslatedDescription": "公众场合打电话—回避",
+        "Levels": {
+            "从未(0%)": "Never(0%)",
+            "偶尔(1-33%)": "Occasionally(1-33%)",
+            "经常(34-66%)": "Often(34-66%)",
+            "总是(67-100%)": "Always(67-100%)"
+        }
+    },
+    "lsas_join_small_groups_fear": {
+        "Description": "Participating in small groups. -Fear/Nervous",
+        "TranslatedDescription": "参加小组活动—害怕/焦虑",
+        "Levels": {
+            "从未(0%)": "Never(0%)",
+            "偶尔(1-33%)": "Occasionally(1-33%)",
+            "经常(34-66%)": "Often(34-66%)",
+            "总是(67-100%)": "Always(67-100%)"
+        }
+    },
+    "lsas_join_small_groups_avoid": {
+        "Description": "Participating in small groups. -Avoidance",
+        "TranslatedDescription": "参加小组活动—回避",
+        "Levels": {
+            "从未(0%)": "Never(0%)",
+            "偶尔(1-33%)": "Occasionally(1-33%)",
+            "经常(34-66%)": "Often(34-66%)",
+            "总是(67-100%)": "Always(67-100%)"
+        }
+    },
+    "lsas_eat_in_public_fear": {
+        "Description": "Eating in public places. -Fear/Nervous",
+        "TranslatedDescription": "公众场合吃东西—害怕/焦虑",
+        "Levels": {
+            "从未(0%)": "Never(0%)",
+            "偶尔(1-33%)": "Occasionally(1-33%)",
+            "经常(34-66%)": "Often(34-66%)",
+            "总是(67-100%)": "Always(67-100%)"
+        }
+    },
+    "lsas_eat_in_public_avoid": {
+        "Description": "Eating in public places. -Avoidance",
+        "TranslatedDescription": "公众场合吃东西—回避",
+        "Levels": {
+            "从未(0%)": "Never(0%)",
+            "偶尔(1-33%)": "Occasionally(1-33%)",
+            "经常(34-66%)": "Often(34-66%)",
+            "总是(67-100%)": "Always(67-100%)"
+        }
+    },
+    "lsas_drink_with_others_in_public_fear": {
+        "Description": "Drinking with others in public places.  -Fear/Nervous",
+        "TranslatedDescription": "公众场合与人共饮—害怕/焦虑",
+        "Levels": {
+            "从未(0%)": "Never(0%)",
+            "偶尔(1-33%)": "Occasionally(1-33%)",
+            "经常(34-66%)": "Often(34-66%)",
+            "总是(67-100%)": "Always(67-100%)"
+        }
+    },
+    "lsas_drink_with_others_in_public_avoid": {
+        "Description": "Drinking with others in public places.  -Avoidance",
+        "TranslatedDescription": "公众场合与人共饮—回避",
+        "Levels": {
+            "从未(0%)": "Never(0%)",
+            "偶尔(1-33%)": "Occasionally(1-33%)",
+            "经常(34-66%)": "Often(34-66%)",
+            "总是(67-100%)": "Always(67-100%)"
+        }
+    },
+    "lsas_talk_with_authority_fear": {
+        "Description": " Talking to people in authority. -Fear/Nervous",
+        "TranslatedDescription": "与重要人物谈话—害怕/焦虑",
+        "Levels": {
+            "从未(0%)": "Never(0%)",
+            "偶尔(1-33%)": "Occasionally(1-33%)",
+            "经常(34-66%)": "Often(34-66%)",
+            "总是(67-100%)": "Always(67-100%)"
+        }
+    },
+    "lsas_talk_with_authority_avoid": {
+        "Description": "Talking to people in authority. -Avoidance",
+        "TranslatedDescription": "与重要人物谈话—回避",
+        "Levels": {
+            "从未(0%)": "Never(0%)",
+            "偶尔(1-33%)": "Occasionally(1-33%)",
+            "经常(34-66%)": "Often(34-66%)",
+            "总是(67-100%)": "Always(67-100%)"
+        }
+    },
+    "lsas_perform_to_audience_fear": {
+        "Description": "Acting, performing or giving a talk in front of an audience -Fear/Nervous",
+        "TranslatedDescription": "在听众前表演/演示或演讲—害怕/焦虑",
+        "Levels": {
+            "从未(0%)": "Never(0%)",
+            "偶尔(1-33%)": "Occasionally(1-33%)",
+            "经常(34-66%)": "Often(34-66%)",
+            "总是(67-100%)": "Always(67-100%)"
+        }
+    },
+    "lsas_perform_to_audience_avoid": {
+        "Description": "Acting, performing or giving a talk in front of an audience -Avoidance",
+        "TranslatedDescription": "在听众前表演/演示或演讲—回避",
+        "Levels": {
+            "从未(0%)": "Never(0%)",
+            "偶尔(1-33%)": "Occasionally(1-33%)",
+            "经常(34-66%)": "Often(34-66%)",
+            "总是(67-100%)": "Always(67-100%)"
+        }
+    },
+    "lsas_attend_party_fear": {
+        "Description": "Going to a party. -Fear/Nervous",
+        "TranslatedDescription": "参加聚会—害怕/焦虑",
+        "Levels": {
+            "从未(0%)": "Never(0%)",
+            "偶尔(1-33%)": "Occasionally(1-33%)",
+            "经常(34-66%)": "Often(34-66%)",
+            "总是(67-100%)": "Always(67-100%)"
+        }
+    },
+    "lsas_attend_party_avoid": {
+        "Description": "Going to a party. -Avoid",
+        "TranslatedDescription": "参加聚会—回避",
+        "Levels": {
+            "从未(0%)": "Never(0%)",
+            "偶尔(1-33%)": "Occasionally(1-33%)",
+            "经常(34-66%)": "Often(34-66%)",
+            "总是(67-100%)": "Always(67-100%)"
+        }
+    },
+    "lsas_work_observed_fear": {
+        "Description": "Working while being observed. -Fear/Nervous",
+        "TranslatedDescription": "在有人注视下工作—害怕/焦虑",
+        "Levels": {
+            "从未(0%)": "Never(0%)",
+            "偶尔(1-33%)": "Occasionally(1-33%)",
+            "经常(34-66%)": "Often(34-66%)",
+            "总是(67-100%)": "Always(67-100%)"
+        }
+    },
+    "lsas_work_observed_avoid": {
+        "Description": "Working while being observed. -Avoidance",
+        "TranslatedDescription": "在有人注视下工作—回避",
+        "Levels": {
+            "从未(0%)": "Never(0%)",
+            "偶尔(1-33%)": "Occasionally(1-33%)",
+            "经常(34-66%)": "Often(34-66%)",
+            "总是(67-100%)": "Always(67-100%)"
+        }
+    },
+    "lsas_writing_observed_fear": {
+        "Description": "Writing while being observed. -Fear/Nervous",
+        "TranslatedDescription": "被人注视下书写—害怕/焦虑",
+        "Levels": {
+            "从未(0%)": "Never(0%)",
+            "偶尔(1-33%)": "Occasionally(1-33%)",
+            "经常(34-66%)": "Often(34-66%)",
+            "总是(67-100%)": "Always(67-100%)"
+        }
+    },
+    "lsas_writing_observed_avoid": {
+        "Description": "Writing while being observed. -Avoidance",
+        "TranslatedDescription": "被人注视下书写—回避",
+        "Levels": {
+            "从未(0%)": "Never(0%)",
+            "偶尔(1-33%)": "Occasionally(1-33%)",
+            "经常(34-66%)": "Often(34-66%)",
+            "总是(67-100%)": "Always(67-100%)"
+        }
+    },
+    "lsas_call_someone_not_know_fear": {
+        "Description": " Calling someone you don’t know very well. -Fear/Nervous",
+        "TranslatedDescription": "与不太熟悉的人打电话—害怕/焦虑",
+        "Levels": {
+            "从未(0%)": "Never(0%)",
+            "偶尔(1-33%)": "Occasionally(1-33%)",
+            "经常(34-66%)": "Often(34-66%)",
+            "总是(67-100%)": "Always(67-100%)"
+        }
+    },
+    "lsas_call_someone_not_know_avoid": {
+        "Description": " Calling someone you don’t know very well. -Avoidance",
+        "TranslatedDescription": "与不太熟悉的人打电话—回避",
+        "Levels": {
+            "从未(0%)": "Never(0%)",
+            "偶尔(1-33%)": "Occasionally(1-33%)",
+            "经常(34-66%)": "Often(34-66%)",
+            "总是(67-100%)": "Always(67-100%)"
+        }
+    },
+    "lsas_attention_fear": {
+        "Description": "Please select 'often' for this question. -Fear/Nervous",
+        "TranslatedDescription": "此题请全选经常—害怕/焦虑",
+        "Levels": {
+            "从未(0%)": "Never(0%)",
+            "偶尔(1-33%)": "Occasionally(1-33%)",
+            "经常(34-66%)": "Often(34-66%)",
+            "总是(67-100%)": "Always(67-100%)"
+        }
+    },
+    "lsas_attention_avoid": {
+        "Description": "Please select 'often' for this question. -Avoidance",
+        "TranslatedDescription": "此题请全选经常—回避",
+        "Levels": {
+            "从未(0%)": "Never(0%)",
+            "偶尔(1-33%)": "Occasionally(1-33%)",
+            "经常(34-66%)": "Often(34-66%)",
+            "总是(67-100%)": "Always(67-100%)"
+        }
+    },
+    "lsas_talk_with_strangers_fear": {
+        "Description": "Talking with people you don’t know very well. -Fear/Nervous",
+        "TranslatedDescription": "与不太熟悉的人交谈—害怕/焦虑",
+        "Levels": {
+            "从未(0%)": "Never(0%)",
+            "偶尔(1-33%)": "Occasionally(1-33%)",
+            "经常(34-66%)": "Often(34-66%)",
+            "总是(67-100%)": "Always(67-100%)"
+        }
+    },
+    "lsas_talk_with_strangers_avoid": {
+        "Description": "Talking with people you don’t know very well. -Avoidance",
+        "TranslatedDescription": "与不太熟悉的人交谈—回避",
+        "Levels": {
+            "从未(0%)": "Never(0%)",
+            "偶尔(1-33%)": "Occasionally(1-33%)",
+            "经常(34-66%)": "Often(34-66%)",
+            "总是(67-100%)": "Always(67-100%)"
+        }
+    },
+    "lsas_meet_strangers_fear": {
+        "Description": "Meeting strangers. -Fear/Nervous",
+        "TranslatedDescription": "与陌生人会面—害怕/焦虑",
+        "Levels": {
+            "从未(0%)": "Never(0%)",
+            "偶尔(1-33%)": "Occasionally(1-33%)",
+            "经常(34-66%)": "Often(34-66%)",
+            "总是(67-100%)": "Always(67-100%)"
+        }
+    },
+    "lsas_meet_strangers_avoid": {
+        "Description": "Meeting strangers. -Avoidance",
+        "TranslatedDescription": "与陌生人会面—回避",
+        "Levels": {
+            "从未(0%)": "Never(0%)",
+            "偶尔(1-33%)": "Occasionally(1-33%)",
+            "经常(34-66%)": "Often(34-66%)",
+            "总是(67-100%)": "Always(67-100%)"
+        }
+    },
+    "lsas_urinating_in_public_bathroom_fear": {
+        "Description": " Urinating in a public bathroom. -Fear/Nervous",
+        "TranslatedDescription": "在公共卫生间小便—害怕/焦虑",
+        "Levels": {
+            "从未(0%)": "Never(0%)",
+            "偶尔(1-33%)": "Occasionally(1-33%)",
+            "经常(34-66%)": "Often(34-66%)",
+            "总是(67-100%)": "Always(67-100%)"
+        }
+    },
+    "lsas_urinating_in_public_bathroom_avoid": {
+        "Description": " Urinating in a public bathroom. -Avoidance",
+        "TranslatedDescription": "在公共卫生间小便—回避",
+        "Levels": {
+            "从未(0%)": "Never(0%)",
+            "偶尔(1-33%)": "Occasionally(1-33%)",
+            "经常(34-66%)": "Often(34-66%)",
+            "总是(67-100%)": "Always(67-100%)"
+        }
+    },
+    "lsas_enter_seated_rooms_fear": {
+        "Description": "Entering a room when others are already seated. -Fear/Nervous",
+        "TranslatedDescription": "进入已有人就坐的房间—害怕/焦虑",
+        "Levels": {
+            "从未(0%)": "Never(0%)",
+            "偶尔(1-33%)": "Occasionally(1-33%)",
+            "经常(34-66%)": "Often(34-66%)",
+            "总是(67-100%)": "Always(67-100%)"
+        }
+    },
+    "lsas_enter_seated_rooms_avoid": {
+        "Description": "Entering a room when others are already seated. -Avoidance",
+        "TranslatedDescription": "进入已有人就坐的房间—回避",
+        "Levels": {
+            "从未(0%)": "Never(0%)",
+            "偶尔(1-33%)": "Occasionally(1-33%)",
+            "经常(34-66%)": "Often(34-66%)",
+            "总是(67-100%)": "Always(67-100%)"
+        }
+    },
+    "lsas_become_center_of_attention_fear": {
+        "Description": "Being the center of attention. -Fear/Nervous",
+        "TranslatedDescription": "成为关注的中心—害怕/焦虑",
+        "Levels": {
+            "从未(0%)": "Never(0%)",
+            "偶尔(1-33%)": "Occasionally(1-33%)",
+            "经常(34-66%)": "Often(34-66%)",
+            "总是(67-100%)": "Always(67-100%)"
+        }
+    },
+    "lsas_become_center_of_attention_avoid": {
+        "Description": "Being the center of attention. -Avoidance",
+        "TranslatedDescription": "成为关注的中心—回避",
+        "Levels": {
+            "从未(0%)": "Never(0%)",
+            "偶尔(1-33%)": "Occasionally(1-33%)",
+            "经常(34-66%)": "Often(34-66%)",
+            "总是(67-100%)": "Always(67-100%)"
+        }
+    },
+    "lsas_speak_up_at_meeting_fear": {
+        "Description": "Speaking up at a meeting. -Fear/Nervous",
+        "TranslatedDescription": "会议上发言—害怕/焦虑",
+        "Levels": {
+            "从未(0%)": "Never(0%)",
+            "偶尔(1-33%)": "Occasionally(1-33%)",
+            "经常(34-66%)": "Often(34-66%)",
+            "总是(67-100%)": "Always(67-100%)"
+        }
+    },
+    "lsas_speak_up_at_meeting_avoid": {
+        "Description": "Speaking up at a meeting. -Avoidance",
+        "TranslatedDescription": "会议上发言—回避",
+        "Levels": {
+            "从未(0%)": "Never(0%)",
+            "偶尔(1-33%)": "Occasionally(1-33%)",
+            "经常(34-66%)": "Often(34-66%)",
+            "总是(67-100%)": "Always(67-100%)"
+        }
+    },
+    "lsas_take_tests_fear": {
+        "Description": "Taking a test. -Fear/Nervous",
+        "TranslatedDescription": "参加测试—害怕/焦虑",
+        "Levels": {
+            "从未(0%)": "Never(0%)",
+            "偶尔(1-33%)": "Occasionally(1-33%)",
+            "经常(34-66%)": "Often(34-66%)",
+            "总是(67-100%)": "Always(67-100%)"
+        }
+    },
+    "lsas_take_tests_avoid": {
+        "Description": "Taking a test. -Avoidance",
+        "TranslatedDescription": "参加测试—回避",
+        "Levels": {
+            "从未(0%)": "Never(0%)",
+            "偶尔(1-33%)": "Occasionally(1-33%)",
+            "经常(34-66%)": "Often(34-66%)",
+            "总是(67-100%)": "Always(67-100%)"
+        }
+    },
+    "lsas_express_disagreement_fear": {
+        "Description": "Expressing a disagreement or disapproval to people you don’t know very well. -Fear/Nervous",
+        "TranslatedDescription": "对不太熟悉的人表达不同的观点和看法—害怕/焦虑",
+        "Levels": {
+            "从未(0%)": "Never(0%)",
+            "偶尔(1-33%)": "Occasionally(1-33%)",
+            "经常(34-66%)": "Often(34-66%)",
+            "总是(67-100%)": "Always(67-100%)"
+        }
+    },
+    "lsas_express_disagreement_avoid": {
+        "Description": "Expressing a disagreement or disapproval to people you don’t know very well. -Avoidance",
+        "TranslatedDescription": "对不太熟悉的人表达不同的观点和看法—回避",
+        "Levels": {
+            "从未(0%)": "Never(0%)",
+            "偶尔(1-33%)": "Occasionally(1-33%)",
+            "经常(34-66%)": "Often(34-66%)",
+            "总是(67-100%)": "Always(67-100%)"
+        }
+    },
+    "lsas_look_in_the_eyes_fear": {
+        "Description": "Looking at people you don't know very well in the eyes. -Fear/Nervous",
+        "TranslatedDescription": "与不太熟悉的人目光对视—害怕/焦虑",
+        "Levels": {
+            "从未(0%)": "Never(0%)",
+            "偶尔(1-33%)": "Occasionally(1-33%)",
+            "经常(34-66%)": "Often(34-66%)",
+            "总是(67-100%)": "Always(67-100%)"
+        }
+    },
+    "lsas_look_in_the_eyes_avoid": {
+        "Description": " Looking at people you don't know very well in the eyes. -Avoidance",
+        "TranslatedDescription": "与不太熟悉的人目光对视—回避",
+        "Levels": {
+            "从未(0%)": "Never(0%)",
+            "偶尔(1-33%)": "Occasionally(1-33%)",
+            "经常(34-66%)": "Often(34-66%)",
+            "总是(67-100%)": "Always(67-100%)"
+        }
+    },
+    "lsas_give_report_to_group_fear": {
+        "Description": "Giving a report to a group. -Fear/Nervous",
+        "TranslatedDescription": "在小组中汇报—害怕/焦虑",
+        "Levels": {
+            "从未(0%)": "Never(0%)",
+            "偶尔(1-33%)": "Occasionally(1-33%)",
+            "经常(34-66%)": "Often(34-66%)",
+            "总是(67-100%)": "Always(67-100%)"
+        }
+    },
+    "lsas_give_report_to_group_avoid": {
+        "Description": "Giving a report to a group. -Avoidance",
+        "TranslatedDescription": "在小组中汇报—回避",
+        "Levels": {
+            "从未(0%)": "Never(0%)",
+            "偶尔(1-33%)": "Occasionally(1-33%)",
+            "经常(34-66%)": "Often(34-66%)",
+            "总是(67-100%)": "Always(67-100%)"
+        }
+    },
+    "lsas_pick_up_someone_fear": {
+        "Description": "Trying to pick up someone. -Fear/Nervous",
+        "TranslatedDescription": "试着搭识某人—害怕/焦虑",
+        "Levels": {
+            "从未(0%)": "Never(0%)",
+            "偶尔(1-33%)": "Occasionally(1-33%)",
+            "经常(34-66%)": "Often(34-66%)",
+            "总是(67-100%)": "Always(67-100%)"
+        }
+    },
+    "lsas_pick_up_someone_avoid": {
+        "Description": "Trying to pick up someone. -Avoidance",
+        "TranslatedDescription": "试着搭识某人—回避",
+        "Levels": {
+            "从未(0%)": "Never(0%)",
+            "偶尔(1-33%)": "Occasionally(1-33%)",
+            "经常(34-66%)": "Often(34-66%)",
+            "总是(67-100%)": "Always(67-100%)"
+        }
+    },
+    "lsas_return_goods_fear": {
+        "Description": "Returning goods to a store. -Fear/Nervous",
+        "TranslatedDescription": "去商店退货—害怕/焦虑",
+        "Levels": {
+            "从未(0%)": "Never(0%)",
+            "偶尔(1-33%)": "Occasionally(1-33%)",
+            "经常(34-66%)": "Often(34-66%)",
+            "总是(67-100%)": "Always(67-100%)"
+        }
+    },
+    "lsas_return_goods_avoid": {
+        "Description": "Returning goods to a store. -Avoidance",
+        "TranslatedDescription": "去商店退货-回避",
+        "Levels": {
+            "从未(0%)": "Never(0%)",
+            "偶尔(1-33%)": "Occasionally(1-33%)",
+            "经常(34-66%)": "Often(34-66%)",
+            "总是(67-100%)": "Always(67-100%)"
+        }
+    },
+    "lsas_give_party_fear": {
+        "Description": "Giving a party. -Fear/Nervous",
+        "TranslatedDescription": "组织聚会—害怕/焦虑",
+        "Levels": {
+            "从未(0%)": "Never(0%)",
+            "偶尔(1-33%)": "Occasionally(1-33%)",
+            "经常(34-66%)": "Often(34-66%)",
+            "总是(67-100%)": "Always(67-100%)"
+        }
+    },
+    "lsas_give_party_avoid": {
+        "Description": "Giving a party. -Avoidance",
+        "TranslatedDescription": "组织聚会—回避",
+        "Levels": {
+            "从未(0%)": "Never(0%)",
+            "偶尔(1-33%)": "Occasionally(1-33%)",
+            "经常(34-66%)": "Often(34-66%)",
+            "总是(67-100%)": "Always(67-100%)"
+        }
+    },
+    "lsas_resist_pressure_salesperson_fear": {
+        "Description": "Resisting a high pressure salesperson. -Fear/Nervous",
+        "TranslatedDescription": "拒绝推销员的强制推销—害怕/焦虑",
+        "Levels": {
+            "从未(0%)": "Never(0%)",
+            "偶尔(1-33%)": "Occasionally(1-33%)",
+            "经常(34-66%)": "Often(34-66%)",
+            "总是(67-100%)": "Always(67-100%)"
+        }
+    },
+    "lsas_resist_pressure_salesperson_avoid": {
+        "Description": "Resisting a high pressure salesperson. -Avoidance",
+        "TranslatedDescription": "拒绝推销员的强制推销—回避",
+        "Levels": {
+            "从未(0%)": "Never(0%)",
+            "偶尔(1-33%)": "Occasionally(1-33%)",
+            "经常(34-66%)": "Often(34-66%)",
+            "总是(67-100%)": "Always(67-100%)"
+        }
+    },
+    "sps_anxiety_writing_front_others": {
+        "Description": "Please indicate how strongly you agree with this question by selecting the corresponding number, where “1” indicates a complete lack of agreement, “5” indicates a complete agreement, a number between “1” and “5” indicates the strength of your agreement or disagreement, and “3” indicates a strong agreement. A number between “1” and “5” indicates how strongly you agree or disagree with the question, and “3” indicates more agreement. -1 I become anxious if I have to write in front of other people.",
+        "TranslatedDescription": "请选择相应的数字来表示您对这一问题的赞同程度，其中，“1”表示完全不符合，“5”表示完全符合，介于“1”和“5”之间的数字表示您认为符合或者不符合的强度，“3”表示较符合。—在别人面前写字时感到焦虑",
+        "Levels": {
+            "和我完全不符合": "Not at all characteristic or true of me.",
+            "和我有一点不符合": "Slightly not characteristic or true of me.",
+            "和我较符合": "Moderately characteristic or true of me.",
+            "和我非常符合": "Very characteristic or true of me.",
+            "和我完全符合": "Extremely characteristic or true of me."
+        }
+    },
+    "sps_shy_using_toilets": {
+        "Description": "I become self-conscious when using public toilets",
+        "TranslatedDescription": "在使用公厕时我会感到羞怯",
+        "Levels": {
+            "和我完全不符合": "Not at all characteristic or true of me.",
+            "和我有一点不符合": "Slightly not characteristic or true of me.",
+            "和我较符合": "Moderately characteristic or true of me.",
+            "和我非常符合": "Very characteristic or true of me.",
+            "和我完全符合": "Extremely characteristic or true of me."
+        }
+    },
+    "sps_suddenly_aware_voices": {
+        "Description": "I can suddenly become aware of my own voice and of others listening to me",
+        "TranslatedDescription": "我会突然在意自己说话声音以及他人听到后的感觉",
+        "Levels": {
+            "和我完全不符合": "Not at all characteristic or true of me.",
+            "和我有一点不符合": "Slightly not characteristic or true of me.",
+            "和我较符合": "Moderately characteristic or true of me.",
+            "和我非常符合": "Very characteristic or true of me.",
+            "和我完全符合": "Extremely characteristic or true of me."
+        }
+    },
+    "sps_nervous_walk_down": {
+        "Description": "I get nervous that people are staring at me as I walk down the street",
+        "TranslatedDescription": "街上别人朝我走来时感到紧张",
+        "Levels": {
+            "和我完全不符合": "Not at all characteristic or true of me.",
+            "和我有一点不符合": "Slightly not characteristic or true of me.",
+            "和我较符合": "Moderately characteristic or true of me.",
+            "和我非常符合": "Very characteristic or true of me.",
+            "和我完全符合": "Extremely characteristic or true of me."
+        }
+    },
+    "sps_blush": {
+        "Description": "I fear I may blush when I am with others",
+        "TranslatedDescription": "和别人相遇时，恐惧让我满脸通红",
+        "Levels": {
+            "和我完全不符合": "Not at all characteristic or true of me.",
+            "和我有一点不符合": "Slightly not characteristic or true of me.",
+            "和我较符合": "Moderately characteristic or true of me.",
+            "和我非常符合": "Very characteristic or true of me.",
+            "和我完全符合": "Extremely characteristic or true of me."
+        }
+    },
+    "sps_uncomfortable_others_seated": {
+        "Description": "I feel self-conscious if I have to enter a room where others are already seated",
+        "TranslatedDescription": "进入一个有人坐着的房间我感到不自然",
+        "Levels": {
+            "和我完全不符合": "Not at all characteristic or true of me.",
+            "和我有一点不符合": "Slightly not characteristic or true of me.",
+            "和我较符合": "Moderately characteristic or true of me.",
+            "和我非常符合": "Very characteristic or true of me.",
+            "和我完全符合": "Extremely characteristic or true of me."
+        }
+    },
+    "sps_worry_shaking_trembling_watched": {
+        "Description": "I worry about shaking or trembling when I’m watched by other people.",
+        "TranslatedDescription": "当被人注视时，我害怕自己晃动或者摔跤",
+        "Levels": {
+            "和我完全不符合": "Not at all characteristic or true of me.",
+            "和我有一点不符合": "Slightly not characteristic or true of me.",
+            "和我较符合": "Moderately characteristic or true of me.",
+            "和我非常符合": "Very characteristic or true of me.",
+            "和我完全符合": "Extremely characteristic or true of me."
+        }
+    },
+    "sps_tense_sit_facing_people_bus": {
+        "Description": "I would get tense if I had to sit facing other people on a bus or a train",
+        "TranslatedDescription": "在公交车或者火车上面对着别人坐下时，感到紧张不安",
+        "Levels": {
+            "和我完全不符合": "Not at all characteristic or true of me.",
+            "和我有一点不符合": "Slightly not characteristic or true of me.",
+            "和我较符合": "Moderately characteristic or true of me.",
+            "和我非常符合": "Very characteristic or true of me.",
+            "和我完全符合": "Extremely characteristic or true of me."
+        }
+    },
+    "sps_panicky_others_see_faint": {
+        "Description": "I get panicky that others might see me to be faint, sick or ill",
+        "TranslatedDescription": "害怕别人会觉得我很虚弱、不舒服或者生病了",
+        "Levels": {
+            "和我完全不符合": "Not at all characteristic or true of me.",
+            "和我有一点不符合": "Slightly not characteristic or true of me.",
+            "和我较符合": "Moderately characteristic or true of me.",
+            "和我非常符合": "Very characteristic or true of me.",
+            "和我完全符合": "Extremely characteristic or true of me."
+        }
+    },
+    "sps_difficult_drink_in_people": {
+        "Description": "I would find it difficult to drink something if in a group of people",
+        "TranslatedDescription": "不敢在别人面前喝东西",
+        "Levels": {
+            "和我完全不符合": "Not at all characteristic or true of me.",
+            "和我有一点不符合": "Slightly not characteristic or true of me.",
+            "和我较符合": "Moderately characteristic or true of me.",
+            "和我非常符合": "Very characteristic or true of me.",
+            "和我完全符合": "Extremely characteristic or true of me."
+        }
+    },
+    "sps_shy_eat_front_stranger": {
+        "Description": "It would make me feel self-conscious to eat in front of a stranger at a restaurant",
+        "TranslatedDescription": "在陌生人面前吃东西感到害羞",
+        "Levels": {
+            "和我完全不符合": "Not at all characteristic or true of me.",
+            "和我有一点不符合": "Slightly not characteristic or true of me.",
+            "和我较符合": "Moderately characteristic or true of me.",
+            "和我非常符合": "Very characteristic or true of me.",
+            "和我完全符合": "Extremely characteristic or true of me."
+        }
+    },
+    "sps_worry_behavior_odd": {
+        "Description": "I am worried people will think my behaviour is odd",
+        "TranslatedDescription": "害怕别人觉得自己行为古怪",
+        "Levels": {
+            "和我完全不符合": "Not at all characteristic or true of me.",
+            "和我有一点不符合": "Slightly not characteristic or true of me.",
+            "和我较符合": "Moderately characteristic or true of me.",
+            "和我非常符合": "Very characteristic or true of me.",
+            "和我完全符合": "Extremely characteristic or true of me."
+        }
+    },
+    "sps_tense_carry_tray_cross_cafe": {
+        "Description": "I would get tense if I had to carry a tray across a crowded cafeteria",
+        "TranslatedDescription": "如果让我拿个一个托盘穿过咖啡厅我会觉得紧张",
+        "Levels": {
+            "和我完全不符合": "Not at all characteristic or true of me.",
+            "和我有一点不符合": "Slightly not characteristic or true of me.",
+            "和我较符合": "Moderately characteristic or true of me.",
+            "和我非常符合": "Very characteristic or true of me.",
+            "和我完全符合": "Extremely characteristic or true of me."
+        }
+    },
+    "sps_worry_lose_control": {
+        "Description": "I worry I’ll lose control of myself in front of other people",
+        "TranslatedDescription": "害怕在他人面前自己会失控",
+        "Levels": {
+            "和我完全不符合": "Not at all characteristic or true of me.",
+            "和我有一点不符合": "Slightly not characteristic or true of me.",
+            "和我较符合": "Moderately characteristic or true of me.",
+            "和我非常符合": "Very characteristic or true of me.",
+            "和我完全符合": "Extremely characteristic or true of me."
+        }
+    },
+    "sps_worry_attract_others": {
+        "Description": "I worry I might do something to attract the attention of others",
+        "TranslatedDescription": "害怕吸引他人的注意",
+        "Levels": {
+            "和我完全不符合": "Not at all characteristic or true of me.",
+            "和我有一点不符合": "Slightly not characteristic or true of me.",
+            "和我较符合": "Moderately characteristic or true of me.",
+            "和我非常符合": "Very characteristic or true of me.",
+            "和我完全符合": "Extremely characteristic or true of me."
+        }
+    },
+    "sps_tense_in_elevator": {
+        "Description": "When in an elevator I am tense if people look at me",
+        "TranslatedDescription": "在电梯里被人注视会感到紧张",
+        "Levels": {
+            "和我完全不符合": "Not at all characteristic or true of me.",
+            "和我有一点不符合": "Slightly not characteristic or true of me.",
+            "和我较符合": "Moderately characteristic or true of me.",
+            "和我非常符合": "Very characteristic or true of me.",
+            "和我完全符合": "Extremely characteristic or true of me."
+        }
+    },
+    "sps_feel_conspicuous_in_queue": {
+        "Description": "I can feel conspicuous standing in a queue",
+        "TranslatedDescription": "站在队伍中觉得自己很显眼",
+        "Levels": {
+            "和我完全不符合": "Not at all characteristic or true of me.",
+            "和我有一点不符合": "Slightly not characteristic or true of me.",
+            "和我较符合": "Moderately characteristic or true of me.",
+            "和我非常符合": "Very characteristic or true of me.",
+            "和我完全符合": "Extremely characteristic or true of me."
+        }
+    },
+    "sps_tense_speaking_front_people": {
+        "Description": "I get tense when I speak in front of other people",
+        "TranslatedDescription": "在众人面前说话很紧张",
+        "Levels": {
+            "和我完全不符合": "Not at all characteristic or true of me.",
+            "和我有一点不符合": "Slightly not characteristic or true of me.",
+            "和我较符合": "Moderately characteristic or true of me.",
+            "和我非常符合": "Very characteristic or true of me.",
+            "和我完全符合": "Extremely characteristic or true of me."
+        }
+    },
+    "sps_worry_head_shake_nod": {
+        "Description": "I worry my head will shake or nod in front of others",
+        "TranslatedDescription": "担心自己在别人面前会点头或者摇头",
+        "Levels": {
+            "和我完全不符合": "Not at all characteristic or true of me.",
+            "和我有一点不符合": "Slightly not characteristic or true of me.",
+            "和我较符合": "Moderately characteristic or true of me.",
+            "和我非常符合": "Very characteristic or true of me.",
+            "和我完全符合": "Extremely characteristic or true of me."
+        }
+    },
+    "sps_awkward_know_watched": {
+        "Description": "I feel awkward and tense if I know people are watching me",
+        "TranslatedDescription": "当有人看着自己时，觉得奇怪且紧张",
+        "Levels": {
+            "和我完全不符合": "Not at all characteristic or true of me.",
+            "和我有一点不符合": "Slightly not characteristic or true of me.",
+            "和我较符合": "Moderately characteristic or true of me.",
+            "和我非常符合": "Very characteristic or true of me.",
+            "和我完全符合": "Extremely characteristic or true of me."
+        }
+    },
+    "other_stratum": {
+        "Description": "Imagine that this ladder represents the different social classes of different families, and the higher the level, the higher the status of the class. For example, 1 represents the bottom of society, and people from these families are the worst off, with the lowest level of education, the least decent jobs, and the lowest incomes; 10 represents the highest level of society, and people from these families are the most advantaged, with the highest levels of education, the most decent jobs and the highest incomes.In light of your situation, think about where you think your family is on the ladder.",
+        "TranslatedDescription": "请您想象一下，这个梯子代表了不同的家庭所处的不同的社会阶层，等级越高，表示其所处的阶层地位越高。例如，1代表社会最底层，来自这些家庭的人其生活境况是最糟糕的，教育水平最低、工作最不体面、收入最低；10代表社会最高层，来自这些家庭的人其生活境况是最优裕的，教育水平最高、工作最体面、收入最高。请结合您的状况，思考一下您觉得自己出身的家庭位于梯子的哪一级？— "
+    },
+    "other_game_time": {
+        "Description": "How many hours per week did you play 3D games in the last six months?",
+        "TranslatedDescription": "最近半年，您每周玩3D游戏的时长（如CS、和平精英、原神等）",
+        "Levels": {
+            "不到1小时": "Less than 1 hour",
+            "从不": "Never",
+            "11-15小时": "11-15 hours",
+            "超过20小时": "More than 20 hours",
+            "6-10小时": "6-10 hours",
+            "1-5小时": "1-5 hours",
+            "16-20小时": "16-20 hours"
+        }
+    },
+    "attention_question": {
+        "Description": "please choose no for this question",
+        "TranslatedDescription": "本题请选择“否”",
+        "Levels": {
+            "是": "Yes",
+            "否": "No"
+        }
+    },
+    "other_steer_direction_not_match": {
+        "Description": "Have you ever experienced steering (e.g., where the direction in your intuition doesn't match the true direction)?",
+        "TranslatedDescription": "您是否有过转向（如：直觉中的方向与真实的方向不一致）的经历？",
+        "Levels": {
+            "否": "No",
+            "是": "Yes"
+        }
+    },
+    "other_kid_go_new_place": {
+        "Description": "When I was a kid (before I was 15), I used to go to places I'd never been before",
+        "TranslatedDescription": "小时候（15岁以前），我经常去一些没去过的地方",
+        "Levels": {
+            "非常符合": "Strongly agree",
+            "符合": "Relatively agree",
+            "不确定": "Not sure",
+            "不符合": "Rel atively disagree",
+            "非常不符合": "Strongly disagree"
+        }
+    },
+    "other_elder_discuss_direction": {
+        "Description": "When I was a child, my elders used to discuss with me topics of directions and routes, such as how to get home from a certain place",
+        "TranslatedDescription": "小时候，长辈经常和我讨论方位和路线的话题，如：从某地如何回家",
+        "Levels": {
+            "非常符合": "Strongly agree",
+            "符合": "Relatively agree",
+            "不确定": "Not sure",
+            "不符合": "Relatively disagree",
+            "非常不符合": "Strongly disagree"
+        }
+    },
+    "other_kid_see_maps": {
+        "Description": "When I was a kid, I used to look at maps",
+        "TranslatedDescription": "小时候，我经常看地图",
+        "Levels": {
+            "非常符合": "Strongly agree",
+            "符合": "Relatively agree",
+            "不确定": "Not sure",
+            "不符合": "Relatively disagree",
+            "非常不符合": "Strongly disagree"
+        }
+    },
+    "other_kid_play_3D_games": {
+        "Description": "When I was a kid, I used to play 3D games such as CS, Peace Elite, ",
+        "TranslatedDescription": "小时候，我经常玩3D游戏，如：CS、和平精英、原神",
+        "Levels": {
+            "非常符合": "Strongly agree",
+            "符合": "Relatively agree",
+            "不确定": "Not sure",
+            "不符合": "Relatively disagree",
+            "非常不符合": "Strongly disagree"
+        }
+    },
+    "other_kid_exercise": {
+        "Description": "When I was a kid, I did a lot of aerobic exercise such as: jogging, swimming, jumping rope”",
+        "TranslatedDescription": "小时候，我经常进行有氧运动，如：慢跑、游泳、跳绳",
+        "Levels": {
+            "非常符合": "Strongly agree",
+            "符合": "Relatively agree",
+            "不确定": "Not sure",
+            "不符合": "Relatively disagree",
+            "非常不符合": "Strongly disagree"
+        }
+    },
+    "other_kid_street_buildings_named_directional_words": {
+        "Description": "When I was a child, there were many streets or buildings in my neighborhood named after directional words, such as: College Road North, Jingwei 10 Road",
+        "TranslatedDescription": "小时候，我家附近有很多以方位词命名的街道或建筑，如：学院北路、经／纬十路",
+        "Levels": {
+            "非常符合": "Strongly agree",
+            "符合": "Relatively agree",
+            "不确定": "Not sure",
+            "不符合": "Relatively disagree",
+            "非常不符合": "Strongly disagree"
+        }
+    },
+    "attention_question_2": {
+        "Description": "Please select “agree” for this topic.",
+        "TranslatedDescription": "该题目请选择“符合”",
+        "Levels": {
+            "符合": "Agree",
+            "不符合": "Disagree"
+        }
+    },
+    "other_anxious_when_losing_way": {
+        "Description": "I get anxious when I lose my way.",
+        "TranslatedDescription": "当迷失方向时，我会感到焦虑",
+        "Levels": {
+            "非常符合": "Strongly agree",
+            "符合": "Relatively agree",
+            "不确定": "Not sure",
+            "不符合": "Relatively disagree",
+            "非常不符合": "Strongly disagree"
+        }
+    },
+    "saq_decide_direction_to_destination": {
+        "Description": "Please read carefully and use the numbers to rate how anxious you feel about the scenarios described in these sentences, where “1” means not at all anxious, “7” means very anxious, and the number between “1 A number between “1” and “5” indicates the level of anxiety you feel. -In a city you are unfamiliar with, when you get out of the train station/bus station/subway station/parking lot, you decide which direction to go to reach your destination.",
+        "TranslatedDescription": "请仔细阅读并通过数字来来评价这些句子中描述的场景给你带来的焦虑程度感受，其中，“1”表示一点也不焦虑，“7”表示非常焦虑，介于“1”和“5”之间的数字表示您感受到的焦虑程度。—在一个你不熟悉的城市里，从火车站/汽车站/地铁站/停车场出来后，决定该朝哪个方向走才能到达目的地"
+    },
+    "saq_find_strange_city_appoint": {
+        "Description": "Finding a place to go to an appointment in a city you don't know.",
+        "TranslatedDescription": "在一个你不熟悉的城市里，找赴约的地方"
+    },
+    "saq_shopping_new_store": {
+        "Description": "Go shopping at a newly opened store, and when you're done, decide how to get to where you want to go next",
+        "TranslatedDescription": "去一个新开业的商店购物，结束后决定怎么走才能到达你接下来想去的地方"
+    },
+    "saq_find_way_back_to_familiar": {
+        "Description": "Finding your way back to a familiar place when you realize you've taken a wrong turn and are lost",
+        "TranslatedDescription": "在你发现自己转错弯并且迷路的时候，找路回到熟悉的地方"
+    },
+    "saq_shopping_in_large_supermarket": {
+        "Description": "Wandering and shopping in a large supermarket you're not familiar with”",
+        "TranslatedDescription": "在一个你不熟悉的大型超市里逛、买东西"
+    },
+    "saq_run_errand_in_strange_building": {
+        "Description": "First time running errands in an office building that you're unfamiliar with and that has a very complex structure.",
+        "TranslatedDescription": "第一次到一个你不熟悉且结构非常复杂的办公楼里办事"
+    },
+    "saq_try_shortcut_route": {
+        "Description": "Try a route that you think might be a shortcut without the help of a map.",
+        "TranslatedDescription": "在没有地图帮忙的情况下，尝试一条你认为可能是捷径的路线"
+    },
+    "saq_windowless_room_asked_direction": {
+        "Description": "When you are in a windowless room and someone asks you how to get somewhere outside the room and asks you to give clear directions",
+        "TranslatedDescription": "当你身处一个无窗的房间里，别人向你询问如何到达房间外的某个地方，并请你给指出明确方向"
+    },
+    "sbsod_good_at_giving_direction": {
+        "Description": "I am very good at giving directions.",
+        "TranslatedDescription": "我十分擅长认路。",
+        "Levels": {
+            "完全不符合": "totally disagree",
+            "非常不符合": "strongly disagree",
+            "较不符合": "relatively disagree",
+            "一般": "neutral",
+            "较符合": "relatively agree",
+            "非常符合": "strongly agree",
+            "完全符合": "totally agree"
+        }
+    },
+    "sbsod_poor_memory": {
+        "Description": "I have a poor memory for where I left things.",
+        "TranslatedDescription": "我经常忘记把东西放在哪了。",
+        "Levels": {
+            "完全不符合": "totally disagree",
+            "非常不符合": "strongly disagree",
+            "较不符合": "relatively disagree",
+            "一般": "neutral",
+            "较符合": "relatively agree",
+            "非常符合": "strongly agree",
+            "完全符合": "totally agree"
+        }
+    },
+    "sbsod_judge_distance": {
+        "Description": "I am very good at judging distances.",
+        "TranslatedDescription": "我很擅长判断距离。",
+        "Levels": {
+            "完全不符合": "totally disagree",
+            "非常不符合": "strongly disagree",
+            "较不符合": "relatively disagree",
+            "一般": "neutral",
+            "较符合": "relatively agree",
+            "非常符合": "strongly agree",
+            "完全符合": "totally agree"
+        }
+    },
+    "sbsod_sense_direction": {
+        "Description": "My “sense of direction” is very good",
+        "TranslatedDescription": "我的方向感很好。",
+        "Levels": {
+            "完全不符合": "totally disagree",
+            "非常不符合": "strongly disagree",
+            "较不符合": "relatively disagree",
+            "一般": "neutral",
+            "较符合": "relatively agree",
+            "非常符合": "strongly agree",
+            "完全符合": "totally agree"
+        }
+    },
+    "sbsod_think_cardinal_directions": {
+        "Description": "I tend to think of my environment in terms of cardinal directions (N, S, E, W).",
+        "TranslatedDescription": "我倾向于按照基本方向（东南西北）来确定所处环境。",
+        "Levels": {
+            "完全不符合": "totally disagree",
+            "非常不符合": "strongly disagree",
+            "较不符合": "relatively disagree",
+            "一般": "neutral",
+            "较符合": "relatively agree",
+            "非常符合": "strongly agree",
+            "完全符合": "totally agree"
+        }
+    },
+    "sbsod_get_lost": {
+        "Description": "I very easily get lost in a new city",
+        "TranslatedDescription": "在新的城市，我很容易迷路。",
+        "Levels": {
+            "完全不符合": "totally disagree",
+            "非常不符合": "strongly disagree",
+            "较不符合": "relatively disagree",
+            "一般": "neutral",
+            "较符合": "relatively agree",
+            "非常符合": "strongly agree",
+            "完全符合": "totally agree"
+        }
+    },
+    "sbsod_enjoy_reading_maps": {
+        "Description": "I enjoy reading maps.",
+        "TranslatedDescription": "我喜欢看地图。",
+        "Levels": {
+            "完全不符合": "totally disagree",
+            "非常不符合": "strongly disagree",
+            "较不符合": "relatively disagree",
+            "一般": "neutral",
+            "较符合": "relatively agree",
+            "非常符合": "strongly agree",
+            "完全符合": "totally agree"
+        }
+    },
+    "sbsod_trouble_understand_direct": {
+        "Description": "I have trouble understanding directions.",
+        "TranslatedDescription": "我的方向感不强。",
+        "Levels": {
+            "完全不符合": "totally disagree",
+            "非常不符合": "strongly disagree",
+            "较不符合": "relatively disagree",
+            "一般": "neutral",
+            "较符合": "relatively agree",
+            "非常符合": "strongly agree",
+            "完全符合": "totally agree"
+        }
+    },
+    "sbsod_good_reading_maps": {
+        "Description": "I am very good at reading maps.",
+        "TranslatedDescription": "我很擅长看地图。",
+        "Levels": {
+            "完全不符合": "totally disagree",
+            "非常不符合": "strongly disagree",
+            "较不符合": "relatively disagree",
+            "一般": "neutral",
+            "较符合": "relatively agree",
+            "非常符合": "strongly agree",
+            "完全符合": "totally agree"
+        }
+    },
+    "sbsod_bad_remember_routes": {
+        "Description": "I don't remember routes very well while riding as a passenger in a car.",
+        "TranslatedDescription": "当我在乘车时，我不能很好地记住路线。",
+        "Levels": {
+            "完全不符合": "totally disagree",
+            "非常不符合": "strongly disagree",
+            "较不符合": "relatively disagree",
+            "一般": "neutral",
+            "较符合": "relatively agree",
+            "非常符合": "strongly agree",
+            "完全符合": "totally agree"
+        }
+    },
+    "sbsod_dont_enjoy_directions": {
+        "Description": "I don't enjoy giving directions.",
+        "TranslatedDescription": "我不喜欢指路。",
+        "Levels": {
+            "完全不符合": "totally disagree",
+            "非常不符合": "strongly disagree",
+            "较不符合": "relatively disagree",
+            "一般": "neutral",
+            "较符合": "relatively agree",
+            "非常符合": "strongly agree",
+            "完全符合": "totally agree"
+        }
+    },
+    "sbsod_not_care_directions": {
+        "Description": "It's not important to me to know where I am.",
+        "TranslatedDescription": "我通常不关心或思考我所在的方位",
+        "Levels": {
+            "完全不符合": "totally disagree",
+            "非常不符合": "strongly disagree",
+            "较不符合": "relatively disagree",
+            "一般": "neutral",
+            "较符合": "relatively agree",
+            "非常符合": "strongly agree",
+            "完全符合": "totally agree"
+        }
+    },
+    "sbsod_let_else_navigate": {
+        "Description": "I usually let someone else do the navigational planning for long trips.",
+        "TranslatedDescription": "我通常让其他人来做长途旅行的行程规划。",
+        "Levels": {
+            "完全不符合": "totally disagree",
+            "非常不符合": "strongly disagree",
+            "较不符合": "relatively disagree",
+            "一般": "neutral",
+            "较符合": "relatively agree",
+            "非常符合": "strongly agree",
+            "完全符合": "totally agree"
+        }
+    },
+    "sbsod_remember_new_routes": {
+        "Description": "I can usually remember a new route after I have traveled it only once.",
+        "TranslatedDescription": "我通常能够记住只走了一次的路。",
+        "Levels": {
+            "完全不符合": "totally disagree",
+            "非常不符合": "strongly disagree",
+            "较不符合": "relatively disagree",
+            "一般": "neutral",
+            "较符合": "relatively agree",
+            "非常符合": "strongly agree",
+            "完全符合": "totally agree"
+        }
+    },
+    "sbsod_bad_mental_map": {
+        "Description": "I don't have a very good “mental map” of my environment.",
+        "TranslatedDescription": "我不能在脑海中对所处环境形成一个很好的地图。",
+        "Levels": {
+            "完全不符合": "totally disagree",
+            "非常不符合": "strongly disagree",
+            "较不符合": "relatively disagree",
+            "一般": "neutral",
+            "较符合": "relatively agree",
+            "非常符合": "strongly agree",
+            "完全符合": "totally agree"
+        }
+    },
+    "residence_flatness_then": {
+        "Description": "By age 12, the flatness of the terrain near where you live was ___",
+        "TranslatedDescription": "12岁之前，您居住地附近的地势平坦程度为",
+        "Levels": {
+            "非常平坦": "Very flat.",
+            "较平坦": "Flat terrain",
+            "一般": "Generally flat terrain",
+            "较崎岖": "More rugged.",
+            "非常崎岖（高低起伏）": "Very rugged (high and low)."
+        }
+    },
+    "geographical_indications_then": {
+        "Description": "Before the age of 12, did you live near any of the following geographic indications (multiple choice) [Multiple choice questions.",
+        "TranslatedDescription": "12岁之前，您居住地附近是否有以下地理标志（可多选）【多选题】"
+    },
+    "residence_properties_then": {
+        "Description": "At that time, the land belonged to",
+        "TranslatedDescription": "当时，该地属于",
+        "Levels": {
+            "农村":"countryside",
+            "城区": "Urban",
+            "城郊／乡镇": "Suburban/township"
+        }
+    },
+    "street_distribution_then": {
+        "Description": "Based on your home address at the time, which of the following is closest to the distribution of street alignments within 1km of your neighborhood (e.g., 1 is a south-north grid, 5 is a complex alignment patchwork)",
+        "TranslatedDescription": "基于您当时的家庭住址，以下哪一项最接近其周边1km以内的街道走向分布（如1为正南正北网格状，5为复杂走向错综状）"
+    },
+    "intersection_num_then": {
+        "Description": "At that time, the number of intersections within 1km of the site was (please fill in the number directly)",
+        "TranslatedDescription": "当时，该地周边1km以内交叉路口数量为（请直接填写个数）"
+    },
+    "residence_flatness_now": {
+        "Description": "Currently, the flatness of the terrain near where you live is",
+        "TranslatedDescription": "目前，您居住地附近的地势平坦程度为",
+        "Levels": {
+            "非常平坦": "Very flat.",
+            "较平坦": "Flat terrain",
+            "一般": "Generally flat terrain",
+            "较崎岖": "More rugged.",
+            "非常崎岖（高低起伏）": "Very rugged (high and low)."
+        }
+    },
+    "geographical_indications_now": {
+        "Description": "Currently, are any of the following geographical indications near where you live [multiple choice]",
+        "TranslatedDescription": "目前，您居住地附近是否有以下地理标志（可多选）【多选题】"
+    },
+    "current_type_site": {
+        "Description": "Currently the site belongs to ___",
+        "TranslatedDescription": "目前该地属于",
+        "Levels": {
+            "农村":"countryside",
+            "城区": "Urban",
+            "城郊／乡镇": "Suburban/township"
+        }
+    },
+    "street_distribution_now": {
+        "Description": "Based on your current home address, which of the following is closest to the distribution of street alignments within 1km of your neighborhood (e.g., 1 is a south-north grid, 5 is a complex alignment patchwork).",
+        "TranslatedDescription": "基于您当时的家庭住址，以下哪一项最接近其周边1km以内的街道走向分布（如1为正南正北网格状，5为复杂走向错综状）"
+    },
+    "intersection_num_now": {
+        "Description": "Currently, the number of crossings within 1km of the site is (please fill in the number directly)",
+        "TranslatedDescription": "目前，该地周边1km以内交叉路口数量为（请直接填写个数）"
+    },
+    "psqi_time_for_bed": {
+        "Description": "During the past month, what time have you usually gone to bed at night?",
+        "TranslatedDescription": "近一个月，通常您晚上上床睡觉的时间是（24小时制）"
+
+    },
+    "psqi_fall_asleep_last_night": {
+        "Description": "During the past month, how long (in minutes) has it usually taken you to fall asleep each night?",
+        "TranslatedDescription": "近1个月，您通常多久能入睡？ （以小时和分钟为单位）",
+        "Levels": {
+            "16-30分钟": "16-30 minutes",
+            "31-60分钟": "31-60 minutes",
+            "> 60分钟": "over 60 minutes",
+            "15分钟及以内": "15 minutes and less"
+        }
+    },
+    "psqi_wake_up_time": {
+        "Description": "In the last month, what time do you usually wake up? (Note: not the time you got up)",
+        "TranslatedDescription": "近1个月，您一般几点醒？（注意：不是起床时间）",
+        "Levels": {
+            "06:00前": "Before 06:00",
+            "06:00后": "06:00~8:00",
+            "8:00~10:00": "8:00~10:00",
+            "10:00后": "After 10:00"
+        }
+    },
+    "psqi_sleep_duration": {
+        "Description": "During the past month, how many hours of actual sleep did you get at night?  (Note: not bedtime, in hours and minutes)",
+        "TranslatedDescription": "近1个月，通常的睡眠时间是多长？(注意：不是卧床时间， 以小时和分钟为单位)"
+    },
+    "psqi_trouble_in_falling_asleep": {
+        "Description": "Have trouble falling asleep for half an hour after you go to bed",
+        "TranslatedDescription": "上床后半小时内不能睡着",
+        "Levels": {
+            "＜1次/周": "<1 times per week",
+            "1-2次/周": "1-2 times per week",
+            "≥3次/周": "≥3times per week",
+            "无": "Never."
+        }
+    },
+    "psqi_easy_early_awaken": {
+        "Description": "Easy or early awakening during the night",
+        "TranslatedDescription": "夜间易醒或早醒",
+        "Levels": {
+            "＜1次/周": "<1 times per week",
+            "1-2次/周": "1-2 times per week",
+            "≥3次/周": "≥3times per week",
+            "无": "Never."
+        }
+    },
+    "psqi_go_to_bathroom_night": {
+        "Description": "Have to get up to use the bathroom",
+        "TranslatedDescription": "夜间去厕所",
+        "Levels": {
+            "＜1次/周": "<1 times per week",
+            "1-2次/周": "1-2 times per week",
+            "≥3次/周": "≥3times per week",
+            "无": "Never."
+        }
+    },
+    "psqi_out_of_breath": {
+        "Description": "Cannot breathe comfortably",
+        "TranslatedDescription": "感觉呼吸不畅",
+        "Levels": {
+            "＜1次/周": "<1 times per week",
+            "1-2次/周": "1-2 times per week",
+            "≥3次/周": "≥3times per week",
+            "无": "Never."
+        }
+    },
+    "psqi_cough_or_snore": {
+        "Description": "Coughing or high snoring",
+        "TranslatedDescription": "咳嗽或鼾声高",
+        "Levels": {
+            "＜1次/周": "<1 times per week",
+            "1-2次/周": "1-2 times per week",
+            "≥3次/周": "≥3times per week",
+            "无": "Never."
+        }
+    },
+    "psqi_too_cold": {
+        "Description": "Feel too cold while sleeping",
+        "TranslatedDescription": "感到太冷",
+        "Levels": {
+            "＜1次/周": "<1 times per week",
+            "1-2次/周": "1-2 times per week",
+            "≥3次/周": "≥3times per week",
+            "无": "Never."
+        }
+    },
+    "psqi_too_hot": {
+        "Description": "Feel too hot while sleeping",
+        "TranslatedDescription": "感到太热",
+        "Levels": {
+            "＜1次/周": "<1 times per week",
+            "1-2次/周": "1-2 times per week",
+            "≥3次/周": "≥3 times per week",
+            "无": "Never."
+        }
+    },
+    "psqi_pain_discomfort": {
+        "Description": "Pain and discomfort",
+        "TranslatedDescription": "疼痛不适",
+        "Levels": {
+            "＜1次/周": "<1 times per week",
+            "1-2次/周": "1-2 times per week",
+            "≥3次/周": "≥ 3times per week",
+            "无": "Never."
+        }
+    },
+    "psqi_other_interfer": {
+        "Description": "Is there anything else that interferes with sleep? Describe if you have。",
+        "TranslatedDescription": "有无其它影响睡眠的事情，有的话请描述"
+
+    },
+    "psqi_sleep_quality_all": {
+        "Description": "Overall in the last 1 month, how would you say the quality of your sleep has been?",
+        "TranslatedDescription": "近1个月，总的来说，您认为您的睡眠质量",
+        "Levels": {
+            "较好": "Fairly good",
+            "不好": "Fairly bad",
+            "很差": "Very bad",
+            "非常好": "Very good"
+        }
+    },
+    "psqi_take_medicine": {
+        "Description": "During the past month, how often have you taken medicine to help you sleep (prescribed or 'over the counter')?",
+        "TranslatedDescription": "近1个月，您服用助眠药物的情况（包括处方药和非处方药）",
+        "Levels": {
+            "＜1次/周": "<1 times per week",
+            "1-2次/周": "1-2 times per week",
+            "≥3次/周": "≥3times per week",
+            "无": "Never."
+
+        }
+    },
+    "psqi_sleepy": {
+        "Description": "During the past month, how often have you had trouble staying awake while driving, eating meals, or engaging in social activity?",
+        "TranslatedDescription": "近1个月，您常感到困倦吗？",
+        "Levels": {
+            "＜1次/周": "<1 times per week",
+            "1-2次/周": "1-2 times per week",
+            "≥3次/周": "≥3times per week",
+            "无": "Never."
+        }
+    },
+    "psqi_lack_of_energy": {
+        "Description": "In the last 1 month, have you had a lack of energy to do things?？",
+        "TranslatedDescription": "近1个月，您做事情的精力不足吗？",
+        "Levels": {
+            "经常有": "Always",
+            "有时有": "Sometimes",
+            "偶尔有": "Occasionally",
+            "没有": "Never"
+        }
+    },
+    "sleep_early_or_late": {
+        "Description": "Do you consider yourself a person who goes to bed early and wakes up early or a person who goes to bed late and wakes up late (night owl)?",
+        "TranslatedDescription": "您认为自己是一个 早睡早起的人 还是晚睡晚起的人（夜猫子）？",
+        "Levels": {
+            "绝对是夜猫子": "Definitely a night owl.",
+            "比起早睡早起的人，更像夜猫子": "More like night owls than people who go to bed early and wake up early",
+            "比起夜猫子，更像一个早睡早起的人": "More of an early to bed and early to rise than a night owl",
+            "绝对是早睡早起的人": "Definitely an early to bed, early to rise."
+        }
+    },
+    "sleep_naps": {
+        "Description": "Do you take short naps during the day",
+        "TranslatedDescription": "6您在白天是否有短暂的午睡？",
+        "Levels": {
+            "从不": "Never",
+            "很少": "seldom",
+            "有时": "Sometimes",
+            "通常": "Usually"
+            
+        }
+    },
+    "residual_time_sleep": {
+            "Description": "If you had an extra 30 minutes outside of a 24-hour day, how likely would you be to use that extra 30 minutes for sleep?”",
+            "TranslatedDescription": "如果在一天24小时之外，多出30分钟，您有多大可能将这多出的30分钟用于睡眠？",
+            "Levels": {
+                "非常可能": "probable",
+                "可能": "possible",
+                "完全不可能": "Not at all"
+            }
+        },
+    "psqi_sleep_quality": {
+        "Description": "During the past month, how would you rate your sleep quality overall?",
+        "TranslatedDescription": "在过去一个月里，您如何评价您的总体睡眠质量？",
+        "Levels": {
+            "非常好": "Very good",
+            "还算好": "Fairly good",
+            "有点差": "Fairly bad",
+            "非常差": "Very bad"
+        }
+    },
+    "sleep_recall_dreams": {
+        "Description": "How often do you recall your dreams?",
+        "TranslatedDescription": "你多长时间回忆一次你的梦",
+        "Levels": {
+            "每周几次": "A couple of times a week.",
+            "每月两到三次": "Two to three times a month",
+            "从不": "Never",
+            "几乎每天早上": "Almost every morning.",
+            "大约每周一次": "About once a week",
+            "每月不到一次": "Less than once a month"
+        }
+    },
+    "psqi_bad_dreams": {
+        "Description": "How often do you have nightmares?",
+        "TranslatedDescription": "你多长时间做一次噩梦？",
+        "Levels": {
+            "每月约一次": "Approximately once a month",
+            "每年不到一次": "Less than once a year",
+            "每月2至3次": "2 to 3 times per month",
+            "每周约2至4次": "Approximately 2 to 4 times per week",
+            "从不": "Never",
+            "每周约一次": "Approximately once a week",
+            "每年约一次": "Approximately once a year",
+            "每周数次": "Several times a week"
+        }
+    },
+    "lucid_dream": {
+        "Description": "How often do you 'lucid dream'? (In lucid dreaming, people realize they are dreaming while the dream is still going on.)",
+        "TranslatedDescription": "你多长时间做一次“清醒梦“？（在清醒梦中，人们在仍进行的梦中意识到自己在做梦）",
+        "Levels": {
+            "从不": "Never",
+            "每年不到一次": "Less than once a year",
+            "每年约一次": "Approximately once a year",
+            "每月约一次": "Approximately once a month",
+            "每月2至3次": "2 to 3 times per month",
+            "每周约一次": "Approximately once a week",
+            "每周约2至4次": "Approximately 2 to 4 times per week",
+            "每周数次": "Several times per week"
+        }
+    },
+    "trouble_falling_asleep": {
+        "Description": "Do you currently have trouble falling asleep if you have adequate access to sleep?",
+        "TranslatedDescription": "如果有足够的睡眠机会，你目前是否有入睡困难？",
+        "Levels": {
+            "从不": "Never",
+            "有时": "Sometimes",
+            "经常": "Always"
+        }
+    },
+    "trouble_stay_asleep":{
+        "Description": "Do you currently have trouble staying asleep (not waking up in the middle of your sleep) if you have enough opportunities to sleep?",
+        "TranslatedDescription": "如果有足够的睡眠机会，你目前是否有保持睡着（不在睡觉中途醒来）的困难？",
+        "Levels": {
+            "从不": "Never",
+            "有时": "Sometimes",
+            "经常": "Always"
+        }
+    },
+    "SAS": {
+        "Description": "Self-Rating Anxiety Scale (SAS) is a self-report assessment device built to measure anxiety levels, based on scoring in 4 groups of manifestations: cognitive, autonomic, motor and central nervous system symptoms. Answering the statements a person should indicate how much each statement applies to him or her within a period of one or two weeks prior to taking the test. Each question is scored on a Likert-type scale of 1–4 (based on these replies: 'a little of the time', 'some of the time', 'good part of the time', 'most of the time'). Some questions are negatively worded to avoid the problem of set response. Overall assessment is done by total score.",
+        "TranslatedDescription": "焦虑自评量表 (SAS) 是一种自我报告评估工具.一个人在回答这些陈述时，应指出每项陈述在他或她参加测试前一或两周内的适用程度。每个问题都采用 1-4 分的李克特量表（基于以下回答）：'有一点时间'、'有些时间'、'大部分时间'、'大多数时间'）。有些问题采用否定式措辞，以避免出现固定答案的问题。总评按总分进行。"
+    },
+    "SIAS": {
+        "Description": "Social Interaction Anxiety Scale(SIAS) is a 20 item self report scale designed to measure social interaction anxiety defined as “distress when meeting and talking with other people” (Mattick and Clarke, 1998, p. 457). This tool is helpful in tracking social anxiety symptoms over time, and may be helpful as part of an assessment for social phobia or other anxiety related disorders.",
+        "TranslatedDescription": "社交互动焦虑量表（SIAS）是一个 20 个项目的自我报告量表，旨在测量社交互动焦虑，其定义为 “与他人见面和交谈时的焦虑”（Mattick 和 Clarke，1998 年，第 457 页）。该工具有助于追踪一段时间内的社交焦虑症状，并可作为社交恐惧症或其他焦虑相关疾病评估的一部分。"
+    },
+    "LSAS": {
+        "Description": "The Liebowitz Social Anxiety Scale (LSAS) is a psychological assessment tool specifically designed to evaluate the range and severity of social anxiety disorder (SAD) symptoms. Introduced by Dr. Michael R. Liebowitz in 1987, the scale addresses the need for a comprehensive measure to adequately reflect the complex nature of social anxiety.",
+        "TranslatedDescription": "利博维茨社交焦虑量表（LSAS）是一种心理评估工具，专门用于评估社交焦虑症（SAD）症状的范围和严重程度。该量表由迈克尔-R-利博维茨博士于 1987 年推出，旨在满足人们对一种能够充分反映社交焦虑症复杂性的综合量表的需求。"
+    },
+    "SAQ": {
+        "Description": "Spatial Anxiety Questionnaire (SAQ) is a psychological tool designed to measure the level of anxiety individuals experience when engaging with spatial tasks or environments. It evaluates how comfortable or anxious a person feels when performing tasks that involve spatial reasoning, navigation, or understanding spatial relationships, such as reading a map, finding directions, or mentally visualizing spatial configurations.",
+        "TranslatedDescription": "空间焦虑问卷(SAQ) 是一种心理工具，用于测量个人在处理空间任务或环境时的焦虑程度。它可以评估一个人在执行涉及空间推理、导航或理解空间关系的任务（如阅读地图、寻找方向或在头脑中想象空间配置）时感到舒适或焦虑的程度。"
+    },
+    "SBSOD": {
+        "Description": "Sense of direction can be measured with the Santa Barbara Sense-of-Direction Scale, a self-assessed psychometric test designed in 2002. This scale has been used to study sense of direction in many contexts, such as driving. It is a standardized self-report measure that assesses an individual's sense of direction. It consists of 27 self-referential statements about some aspect of environmental spatial cognition to be rated on a scale from 1 (strongly agree) to 7 (strongly disagree). Approximately half of the items are stated positively and half are stated negatively. The SBSOD has been found to be internally consistent and has good test-retest reliability. It has also been validated through a series of four studies which suggest that the SBSOD is related to tasks that require one to update location in space as a result of self-motion.[citation needed] The scale has been used in research and practical applications related to environmental spatial ability, providing a tool for assessing individual differences in sense of direction (SOD) that may have implications for navigation, wayfinding, and other spatial tasks.",
+        "TranslatedDescription": "方向感可以用圣巴巴拉方向感量表来测量，该量表是 2002 年设计的一种自我评估心理测验。该量表已被用于研究驾驶等多种情况下的方向感。它是一种标准化的自我报告量表，用于评估个人的方向感。它由 27 个关于环境空间认知某些方面的自我参照陈述组成，评分范围从 1（非常同意）到 7（非常不同意)。大约一半的项目是正面陈述，一半是负面陈述。SBSOD 具有良好的内部一致性和测试-再测试可靠性。该量表已被用于与环境空间能力相关的研究和实际应用中，为评估方向感(SOD)的个体差异提供了一种工具，这可能会对导航、寻路和其他空间任务产生影响。"
+    },
+    "SPS": {
+        "Description": "Social Phobia Scale (SPS) is a psychological self-report measure designed to assess the severity of social anxiety or social phobia, specifically in situations where individuals fear being observed or evaluated by others. The scale focuses on performance-based social anxiety, such as fear of being watched while eating, drinking, writing, or engaging in other activities. It is often used in clinical and research settings to diagnose and evaluate social anxiety disorder (SAD).",
+        "TranslatedDescription": "社交恐惧症量表(Social Phobia Scale,SPS)是一种心理自我报告量表，旨在评估社交焦虑或社交恐惧症的严重程度，特别是在个人害怕被他人观察或评价的情况下。该量表侧重于基于表现的社交焦虑，如在吃饭、喝水、写作或从事其他活动时害怕被人注视。该量表常用于临床和研究机构诊断和评估社交焦虑症(SAD)。"
+    },
+    "Other": {
+        "Description": "Mean scores on other scales",
+        "TranslatedDescription": "其他量表平均分数"
+    }
+}

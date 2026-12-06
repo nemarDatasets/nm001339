@@ -1,0 +1,41 @@
+{
+  "participant_id": {
+    "Description": "BIDS participant identifier"
+  },
+  "index": {
+    "Description": "Index number indicating the order or sequence of the trial within the experiment (1-36)"
+  },
+  "block": {
+    "Description": "Indicates the block number (1-6). Each block consists of 6 trials. The conditions 'Space' and 'Social' alternate across blocks."
+  },
+  "type": {
+    "Description": "Indicates the type of task or phase within the experiment",
+    "Levels": {
+      "Test": "Testing phase, where participants perform the main task",
+      "Memory": "Memory phase, where participants recall or reproduce information"
+    }
+  },
+  "stats": {
+    "Description": "Indicates the category of statistical or contextual information",
+    "Levels": {
+      "Space": "Context-related to spatial information",
+      "Social": "Context-related to social interactions or avatars"
+    }
+  },
+  "listname": {
+    "Description": "Name of the list or category associated with the trial (e.g., stimulus list)"
+  },
+  "x_pos": {
+    "Description": "X-coordinate position in 3D space (e.g., for spatial tasks)"
+  },
+  "y_pos": {
+    "Description": "Y-coordinate position in 3D space (e.g., for spatial tasks)"
+  },
+  "z_pos": {
+    "Description": "Z-coordinate position in 3D space (e.g., for spatial tasks)"
+  },
+  "timestamp": {
+    "Description": "Elapsed trajectory time in seconds relative to the first recorded sample of the session (converted from acquisition clock timestamps for participant de-identification).",
+    "Units": "s"
+  }
+}

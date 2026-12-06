@@ -1,0 +1,37 @@
+{
+  "Name": "EEG Dataset of Exploring Navigation in Virtual Reality",
+  "BIDSVersion": "1.7.0",
+  "DatasetType": "raw",
+  "Authors": [
+    "Haiyan Wu",
+    "Xuanji Chen",
+    "Junyuan Zheng"
+  ],
+  "Funding": [
+    "See https://childmind.org/science/global-open-science/healthy-brain-network/#donors",
+    "NIH/NIMH R01MH125934 for BIDS data preparation"
+  ],
+  "Acknowledgements": "If you use this dataset, please cite: Your Name et al. (Year) Title. Journal.",
+  "SourceDatasets": [
+    {
+      "URL": "https://www.scidb.cn/en/detail?dataSetId=9cacad83bdaa45d08a264c7f2d21a222&version=V3",
+      "DOI": "10.57760/sciencedb.23155",
+      "Version": "V3"
+    }
+  ],
+  "Version": "1.0.0",
+  "License": "CC0-1.0",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "EthicsApprovals": [
+    "Each participant voluntarily enrolled in and signed the informed consent form before the experiment and received a 200-mops supermarket coupon as compensation for their participation. All the procedures involved were by the Declaration of Helsinki and were approved by the Institutional Review Board (IRB) of the University of Macau (BSERE21-APP005-ICI)."
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s41597-025-06175-2"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "nemar-digestion-framework ScienceDB BIDS-EEG curator",
+      "Description": "Retained primary BrainVision (.vhdr/.eeg/.vmrk), CapTrak 3D coordinates, beh/, and phenotype/ from ScienceDB 10.57760/sciencedb.23155 V3 (omitting duplicate .fif exports and derivatives/epochs), scrubbed behavioral/header dates and aliases, populated mBrainTrain Smarting PRO hardware metadata, and documented all LSL event codes."
+    }
+  ]
+}

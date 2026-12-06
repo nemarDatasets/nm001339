@@ -1,0 +1,63 @@
+Brain Vision Data Exchange Marker File, Version 1.0
+; Exported using pybv 0.7.5
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-11_task-navigation_run-03_eeg.eeg
+
+[Marker Infos]
+; Each entry: Mk<Marker number>=<Type>,<Description>,<Position in data points>,
+;             <Size in data points>, <Channel number (0 = marker is related to all channels)>
+;             <Date (YYYYMMDDhhmmssuuuuuu)>
+; Fields are delimited by commas, some fields might be omitted (empty).
+; Commas in type or description text are coded as "\1".
+Mk1=Stimulus,S 16,23364,1,0
+Mk2=Stimulus,S  6,36724,1,0
+Mk3=Stimulus,S  3,58210,1,0
+Mk4=Stimulus,S  9,62436,1,0
+Mk5=Stimulus,S  7,62437,1,0
+Mk6=Stimulus,S  8,64631,1,0
+Mk7=Stimulus,S  9,66484,1,0
+Mk8=Stimulus,S  7,66485,1,0
+Mk9=Stimulus,S  8,66513,1,0
+Mk10=Stimulus,S  9,67651,1,0
+Mk11=Stimulus,S  7,67651,1,0
+Mk12=Stimulus,S  8,70178,1,0
+Mk13=Stimulus,S 10,70850,1,0
+Mk14=Stimulus,S 16,71977,1,0
+Mk15=Stimulus,S  5,83930,1,0
+Mk16=Stimulus,S  2,90779,1,0
+Mk17=Stimulus,S  1,99235,1,0
+Mk18=Stimulus,S  9,104829,1,0
+Mk19=Stimulus,S  7,104829,1,0
+Mk20=Stimulus,S  8,107223,1,0
+Mk21=Stimulus,S  9,107914,1,0
+Mk22=Stimulus,S  7,107915,1,0
+Mk23=Stimulus,S  9,109969,1,0
+Mk24=Stimulus,S  7,109970,1,0
+Mk25=Stimulus,S  8,110175,1,0
+Mk26=Stimulus,S 11,110882,1,0
+Mk27=Stimulus,S 16,114008,1,0
+Mk28=Stimulus,S  9,115628,1,0
+Mk29=Stimulus,S  7,115629,1,0
+Mk30=Stimulus,S  8,120038,1,0
+Mk31=Stimulus,S 12,120443,1,0
+Mk32=Stimulus,S 16,121120,1,0
+Mk33=Stimulus,S  5,128988,1,0
+Mk34=Stimulus,S  4,135557,1,0
+Mk35=Stimulus,S  1,146632,1,0
+Mk36=Stimulus,S  9,152130,1,0
+Mk37=Stimulus,S  7,152130,1,0
+Mk38=Stimulus,S  8,153597,1,0
+Mk39=Stimulus,S 13,154291,1,0
+Mk40=Stimulus,S 16,155329,1,0
+Mk41=Stimulus,S  5,160263,1,0
+Mk42=Stimulus,S  4,165522,1,0
+Mk43=Stimulus,S  1,173674,1,0
+Mk44=Stimulus,S  9,179268,1,0
+Mk45=Stimulus,S  7,179268,1,0
+Mk46=Stimulus,S  8,180363,1,0
+Mk47=Stimulus,S 14,180807,1,0
+Mk48=Stimulus,S 16,187048,1,0
+Mk49=Stimulus,S  9,199270,1,0
+Mk50=Stimulus,S 15,349304,1,0

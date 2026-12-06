@@ -1,0 +1,23 @@
+{
+  "participant_id": {
+    "Description": "BIDS participant identifier"
+  },
+  "trial": {
+    "Description": "Number of the trial. Each trial represents a single experimental session or test within the study. It includes timestamps and state changes during the session."
+  },
+  "type": {
+    "Description": "Indicates the type of task or phase within the experiment",
+    "Levels": {
+      "SpaceNavigation": "Navigation task in a spatial context where participants perform spatial navigation tasks",
+      "SpaceNavigation_Memory": "Memory phase for the spatial navigation task, where participants recall or reproduce information",
+      "SocialNavigation": "Navigation task in a social context involving avatars or social scenarios",
+      "SocialNavigation_Memory": "Memory phase for the social navigation task, where participants recall or reproduce social interaction details"
+    }
+  },
+  "score": {
+    "Description": "Score or measure of performance during the trial, such as a positive, negative, or neutral value representing task outcomes"
+  },
+  "valid": {
+    "Description": "Indicates whether the trial data is valid. In this case, 1 represents valid data"
+  }
+}

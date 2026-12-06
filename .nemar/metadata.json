@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "EEG Dataset of Exploring Navigation in Virtual Reality",
+  "description": "A wireless 32-channel EEG dataset recorded from 60 healthy adults (59 with EEG) while they navigated a Unity 3D virtual reality environment (HTC Vive Pro) containing spatial landmarks, reward/punishment treasure boxes, and social avatars. The dataset includes about 101 hours of BrainVision EEG with CapTrak electrode coordinates, 1,000 Hz VR trajectory and behavioral recall logs, and standardized psychological questionnaire phenotypes. It supports research on neural correlates of spatial and social navigation.",
+  "methods_description": "EEG was recorded with an mBrainTrain Smarting PRO amplifier (32 channels, mostly 500 Hz) through the Smarting Streamer, with individually digitized CapTrak electrode positions. Participants completed a resting-state baseline, practice laps with a surprise memory test, spatial and social wayfinding in VR with LSL event markers, and post-navigation recognition and scene-arrangement tasks. Behavioral trajectories were logged at 1,000 Hz and questionnaires were collected.",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
   "authors": {
     "Haiyan Wu": {
       "orcid": "0000-0001-8869-6636"
@@ -8,6 +13,28 @@
     "Xuanji Chen": {},
     "Junyuan Zheng": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "virtual reality"
+    },
+    {
+      "term": "spatial navigation"
+    },
+    {
+      "term": "social cognition"
+    },
+    {
+      "term": "reward and punishment"
+    },
+    {
+      "term": "Spatial Navigation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D065854"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.57760/sciencedb.23155",
@@ -32,23 +59,36 @@
   ],
   "funding_references": [
     {
-      "funder_name": "See https://childmind.org/science/global-open-science/healthy-brain-network/#donors"
+      "funder_name": "Science and Technology Development Fund (FDCT) of Macau",
+      "award_number": "0127/2020/A3"
     },
     {
-      "funder_name": "NIH/NIMH",
-      "award_number": "R01MH125934",
-      "award_title": "BIDS data preparation"
+      "funder_name": "Science and Technology Development Fund (FDCT) of Macau",
+      "award_number": "0041/2022/A"
+    },
+    {
+      "funder_name": "Science and Technology Development Fund (FDCT) of Macau",
+      "award_number": "0112/2024/RIA2"
+    },
+    {
+      "funder_name": "Natural Science Foundation of Guangdong Province",
+      "award_number": "2021A1515012509"
+    },
+    {
+      "funder_name": "Shenzhen-Hong Kong-Macao Science and Technology Innovation Project",
+      "award_number": "SGDX2020110309280100"
+    },
+    {
+      "funder_name": "University of Macau",
+      "award_number": "MYRG2022-00188-ICI"
     }
   ],
-  "title": "EEG Dataset of Exploring Navigation in Virtual Reality",
-  "license": "CC0-1.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "Neuroimaging Dataset",
   "modalities": [
     "beh",
     "eeg"
   ],
-  "resource_type_specific": "Neuroimaging Dataset",
   "sizes": [
     "21.38 GB (483 files)"
   ],
@@ -61,27 +101,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "description": "This dataset contains wireless 32-channel EEG, virtual-reality navigation trajectories, behavioral recall logs, and psychological questionnaire data from 60 healthy adults. Participants navigated a Unity 3D HTC Vive Pro environment containing spatial landmarks, reward and punishment treasure boxes, and social avatars. It supports research on spatial and social navigation, memory, and affective decision-making.",
-  "methods_description": "EEG was recorded at 500 Hz with an mBrainTrain Smarting PRO 32-channel amplifier, using individually digitized CapTrak electrode coordinates. Participants completed a resting-state baseline, practice laps with a surprise memory test, spatial and social wayfinding with landmark pointing and ratings, and post-navigation recognition and scene arrangement tasks. VR trajectories were logged at 1,000 Hz, and events were sent via LSL markers.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "virtual reality"
-    },
-    {
-      "term": "spatial navigation"
-    },
-    {
-      "term": "social navigation"
-    },
-    {
-      "term": "memory"
-    },
-    {
-      "term": "reward and punishment"
-    }
-  ],
-  "source_hash": "9fb08eee9377aa29899b78b89fd1fc20d6158ffdaca9d7422ed40c77c68d2b65"
+  "source_hash": "d38b560183e82d46b634695624d4194dd9917a4a9a01800de68a904131f13344"
 }

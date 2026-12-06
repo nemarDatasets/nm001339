@@ -1,2 +1,5 @@
+1.0.1 2026-12-06
+  - Replaced upstream MNE-BIDS template Funding/Acknowledgements in dataset_description.json with Zheng et al. (2025) grant acknowledgements, cleared MNE-BIDS 125.0 Hz Nyquist placeholders on the 4 250 Hz runs (sub-30 and sub-48), documented upstream 0.1-30.0 Hz bandpass filtering and restored 33rd FCz channel on sub-53 run-01, and reconciled all 241 runs in README.md.
+
 1.0.0 2026-12-06
   - Initial BIDS-EEG curation of ScienceDB 10.57760/sciencedb.23155 V3 (60 participants [59 with 500 Hz 32-ch mBrainTrain Smarting PRO BrainVision EEG across 241 runs + CapTrak 3D coordinates, sub-16 behavioral-only], VR spatial and social navigation task, date-scrubbed).

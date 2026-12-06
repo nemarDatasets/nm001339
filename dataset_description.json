@@ -8,10 +8,11 @@
     "Junyuan Zheng"
   ],
   "Funding": [
-    "See https://childmind.org/science/global-open-science/healthy-brain-network/#donors",
-    "NIH/NIMH R01MH125934 for BIDS data preparation"
+    "Science and Technology Development Fund (FDCT) of Macau (0127/2020/A3, 0041/2022/A, 0112/2024/RIA2)",
+    "Natural Science Foundation of Guangdong Province (2021A1515012509)",
+    "Shenzhen-Hong Kong-Macao Science and Technology Innovation Project (SGDX2020110309280100)",
+    "University of Macau MYRG (MYRG2022-00188-ICI)"
   ],
-  "Acknowledgements": "If you use this dataset, please cite: Your Name et al. (Year) Title. Journal.",
   "SourceDatasets": [
     {
       "URL": "https://www.scidb.cn/en/detail?dataSetId=9cacad83bdaa45d08a264c7f2d21a222&version=V3",
@@ -19,7 +20,7 @@
       "Version": "V3"
     }
   ],
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "License": "CC0-1.0",
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
   "EthicsApprovals": [

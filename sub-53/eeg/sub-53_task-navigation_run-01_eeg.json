@@ -3,7 +3,13 @@
   "Manufacturer": "mBrainTrain",
   "PowerLineFrequency": 50,
   "SamplingFrequency": 500.0,
-  "SoftwareFilters": "n/a",
+  "SoftwareFilters": {
+    "BandpassFilter": {
+      "LowCutoffHz": 0.1,
+      "HighCutoffHz": 30.0,
+      "Description": "Upstream pybv re-export with 0.1-30.0 Hz bandpass filter and restored FCz reference channel"
+    }
+  },
   "RecordingDuration": 82.568,
   "RecordingType": "continuous",
   "EEGReference": "n/a",

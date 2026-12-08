@@ -34,5 +34,6 @@
       "Name": "nemar-digestion-framework ScienceDB BIDS-EEG curator",
       "Description": "Retained primary BrainVision (.vhdr/.eeg/.vmrk), CapTrak 3D coordinates, beh/, and phenotype/ from ScienceDB 10.57760/sciencedb.23155 V3 (omitting duplicate .fif exports and derivatives/epochs), scrubbed behavioral/header dates and aliases, populated mBrainTrain Smarting PRO hardware metadata, and documented all LSL event codes."
     }
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001339"
 }

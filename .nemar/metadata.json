@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG Dataset of Exploring Navigation in Virtual Reality",
-  "description": "A wireless 32-channel EEG dataset recorded from 60 healthy adults (59 with EEG) while they navigated a Unity 3D virtual reality environment (HTC Vive Pro) containing spatial landmarks, reward/punishment treasure boxes, and social avatars. The dataset includes about 101 hours of BrainVision EEG with CapTrak electrode coordinates, 1,000 Hz VR trajectory and behavioral recall logs, and standardized psychological questionnaire phenotypes. It supports research on neural correlates of spatial and social navigation.",
-  "methods_description": "EEG was recorded with an mBrainTrain Smarting PRO amplifier (32 channels, mostly 500 Hz) through the Smarting Streamer, with individually digitized CapTrak electrode positions. Participants completed a resting-state baseline, practice laps with a surprise memory test, spatial and social wayfinding in VR with LSL event markers, and post-navigation recognition and scene-arrangement tasks. Behavioral trajectories were logged at 1,000 Hz and questionnaires were collected.",
+  "description": "This dataset provides wireless 32-channel scalp EEG recorded from 60 healthy adults (59 with usable EEG) as they navigated a Unity 3D virtual reality environment on an HTC Vive Pro. The environment contained spatial landmarks, reward and punishment treasure boxes, and social avatars. It also includes VR trajectory and behavioral recall logs, 3D digitized electrode coordinates, and psychological questionnaire phenotypes. It supports research on spatial and social navigation, memory, and affective decision making.",
+  "methods_description": "EEG was recorded with an mBrainTrain Smarting PRO amplifier (32 channels, 500 Hz for most runs, 250 Hz for four runs) and streamed in BrainVision format via LSL, with CapTrak 3D electrode coordinates. Participants completed a resting-state baseline, practice laps, a surprise memory test, spatial and social wayfinding with reward and punishment interactions, and post-navigation recognition and scene arrangement tasks. VR trajectories were logged at 1,000 Hz. Easy (4 box/avatar) and hard (8 box/avatar) map configurations were used.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -30,9 +30,7 @@
       "term": "reward and punishment"
     },
     {
-      "term": "Spatial Navigation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D065854"
+      "term": "memory"
     }
   ],
   "related_identifiers": [
@@ -99,7 +97,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "d38b560183e82d46b634695624d4194dd9917a4a9a01800de68a904131f13344"
+  "source_hash": "72f5c5cbc2afd0280778d7fe3533489587956931b44a6bc768a2264ad155a07f"
 }
